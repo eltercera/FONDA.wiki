@@ -1,4 +1,4 @@
-# 2. Descripción general
+# 2 Descripción general
 ***
 
 ## 2.1 Perspectiva del producto

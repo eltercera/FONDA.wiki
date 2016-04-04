@@ -1,4 +1,4 @@
-Índice
+# Índice
 ***
 
 * [1 Introducción](SRS_1_Introduccion#1-introducción)
@@ -13,3 +13,5 @@
  * [2.3 Características de los usuarios](SRS_2_Descripcion_general#23-características-de-los-usuarios)
  * [2.4 Restricciones](SRS_2_Descripcion_general#24-restricciones)
  * [2.5 Suposiciones y dependencias](SRS_2_Descripcion_general#25-suposiciones-y-dependencias)
+* [3 Especificación de requerimientos](SRS_3_Especificacion_de_requerimientos#3-especificación-de-requerimientos)
+ * [3.1 Módulos del sistema](SRS_3_Especificacion_de_requerimientos#31-módulos-del-sistema)
