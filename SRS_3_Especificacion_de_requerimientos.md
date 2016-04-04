@@ -1,3 +1,7 @@
+|[2 Descripción general](SRS_2_Descripcion_general#2-gescripción-general)|[Índice](SRS_Index)|
+|------------------------------------------------------------------------|-------------------|
+----------------------------------------------------------------------------------------------
+
 # 3 Especificación de requerimientos
 ***
 
@@ -14,3 +18,7 @@
  * Módulo 3: Módulo para la búsqueda de restaurantes.
  * Módulo 4: Módulo de reserva de mesa y arribo al restaurante.
  * Módulo 5: Módulo para la gestión y pago de órdenes.
+ 
+----------------------------------------------------------------------------------------------
+|[2 Descripción general](SRS_2_Descripcion_general#2-gescripción-general)|[Índice](SRS_Index)|
+|------------------------------------------------------------------------|-------------------|
