@@ -6,6 +6,8 @@
 
 #### 3.1.4.1 Propósito
 
+Este módulo proveera a los usuarios del sistema los medios para gestionar la caja del restaurante, como realizar los pagos de sus pedidos, facturación, entre otros.
+
 #### 3.1.4.2 Requerimientos funcionales
 
 | Identificador | Requerimiento | Prioridad |
