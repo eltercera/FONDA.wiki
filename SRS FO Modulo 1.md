@@ -10,6 +10,12 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 
 ####3.1.5.2 Requerimientos funcionales####
 
+| Identificador | Requerimiento | Prioridad |
+|:-------------:|:--------------|:---------:|
+| FONDA_RF_FO_1_1 | El sistema deberá ... | Alta |
+| FONDA_RF_FO_1_2 | El sistema deberá ... | Media |
+| FONDA_RF_FO_1_3 | El sistema deberá ... | Baja |
+
 ####3.1.5.3 Casos de uso####
 
 

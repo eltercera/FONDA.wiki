@@ -16,7 +16,7 @@
 
 ## 1.6 Espesificación de estandares
 
-Para efectos de este documento se establecen los siguientes estandardizares para la identificación de  requerimientos y casos de usos.
+Para efectos de este documento se establecen los siguientes estandares para la identificación de requerimientos y casos de usos.
 
 Cada identificador es único y debe cumplir con la siguiente estructura. 
 

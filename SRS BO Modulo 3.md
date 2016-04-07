@@ -10,6 +10,12 @@ El proposito del modulo 3 es gestionar el menu del restaurante dependiendo del u
 
 ####3.1.3.2 Requerimientos funcionales####
 
+| Identificador | Requerimiento | Prioridad |
+|:-------------:|:--------------|:---------:|
+| FONDA_RF_BO_3_1 | El sistema deberá ... | Alta |
+| FONDA_RF_BO_3_2 | El sistema deberá ... | Media |
+| FONDA_RF_BO_3_3 | El sistema deberá ... | Baja |
+
 ####3.1.3.3 Casos de uso####
 
 

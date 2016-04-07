@@ -8,6 +8,12 @@
 
 ####3.1.4.2 Requerimientos funcionales####
 
+| Identificador | Requerimiento | Prioridad |
+|:-------------:|:--------------|:---------:|
+| FONDA_RF_BO_4_1 | El sistema deberá ... | Alta |
+| FONDA_RF_BO_4_2 | El sistema deberá ... | Media |
+| FONDA_RF_BO_4_3 | El sistema deberá ... | Baja |
+
 ####3.1.4.3 Casos de uso####
 
 
