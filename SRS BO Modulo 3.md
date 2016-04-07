@@ -6,7 +6,7 @@
 
 ####3.1.3.1 Propósito####
 
-El proposito del modulo 3 es gestionar el menu del restaurante dependiendo del usuario
+El proposito del modulo 3 es gestionar el menu del restaurante dependiendo del usuario hola
 
 ####3.1.3.2 Requerimientos funcionales####
 
