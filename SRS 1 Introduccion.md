@@ -14,7 +14,7 @@
 
 ## 1.5 Resumen
 
-## 1.6 Espesificación de estandares
+## 1.6 Especificación de estandares
 
 Para efectos de este documento se establecen los siguientes estandares para la identificación de requerimientos y casos de usos.
 
