@@ -21,12 +21,12 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 
 | Identificador | FONDA_CU_FO_1_1 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 1 |
+| **Caso de uso** | Nombre el caso de uso 1 |
 | **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
 | **Condición final de éxito** | Descripción de la conficion final de éxito |
 | **Condición Final de Fallo** | Descripción de la conficion final de fallo
 | **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| **Disparador** | El usuario ingresa a la página. |
 
 ##### Escenario Principal de Éxito 
 * 1. Paso 1.
@@ -43,12 +43,12 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 ***
 | Identificador | FONDA_CU_FO_1_2 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 2 |
+| **Caso de uso** | Nombre el caso de uso 2 |
 | **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
 | **Condición final de éxito** | Descripción de la conficion final de éxito |
 | **Condición Final de Fallo** | Descripción de la conficion final de fallo
 | **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| **Disparador** | El usuario ingresa a la página. |
 
 ##### Escenario Principal de Éxito 
 * 1. Paso 1.
@@ -65,12 +65,12 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 ***
 | Identificador | FONDA_CU_FO_1_3 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 3 |
+| **Caso de uso** | Nombre el caso de uso 3 |
 | **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
 | **Condición final de éxito** | Descripción de la conficion final de éxito |
 | **Condición Final de Fallo** | Descripción de la conficion final de fallo
 | **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| **Disparador** | El usuario ingresa a la página. |
 
 ##### Escenario Principal de Éxito 
 * 1. Paso 1.
