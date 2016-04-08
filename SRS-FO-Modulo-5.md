@@ -34,7 +34,7 @@
  * 1.1.1 El sistema muestra un mensaje informativo “La cuenta no puede ser cerrada”.
 
 ***
-| Identificador | FONDA_CU_FO_5_2 |
+| Identificador | FONDA_CU_FO_5_1 |
 |-------------:|:------------|
 | Caso de uso | Mostrar las ordenes por mesa |
 | **Precondición** | Conexión de red.<br> Pedir Cierre de Cuenta. |
@@ -52,6 +52,24 @@
  * 1.1.1 El sistema muestra un mensaje informativo “La mesa no posee ordenes”.
 * 2.1 No se permite realizar el pago de la orden.
  * 2.1.1 El sistema muestra un mensaje informativo “No se puede ir al siguiente paso”.
+
+***
+| Identificador | FONDA_CU_FO_5_3 |
+|-------------:|:------------|
+| Caso de uso | Dejar Propina |
+| **Precondición** | Conexión de red <br> Realizar Pago |
+| **Condición final de éxito** | Añadir o no propina a la cuenta a pagar. |
+| **Condición Final de Fallo** | No se puede realizar la operación.
+| **Actor(es) Primario(s)** | Usuario |
+| Disparador | El usuario realiza el pago de la orden. |
+
+##### Escenario Principal de Éxito 
+* 1. El usuario Selecciona la opción “Realizar Pago” →”Ver Resumen” →”Dejar Propina”
+* 2. El sistema añade el monto de la propina al total. El Caso de uso termina.
+
+##### Extensiones
+* 2.1 No se puede añadir la propina.
+ * 2.1.1 El sistema muestra un mensaje informativo “La propina no puede ser añadida”.
 
 ***
 | Identificador | FONDA_CU_FO_5_3 |
