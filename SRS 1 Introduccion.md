@@ -33,19 +33,19 @@ FONDA no contempla otros procesos o funcionalidades tanto del restaurante como d
 
 ## 1.3 Definiciones, Acrónimos y Abreviaciones
 
-* **Aplicación móvil:** .
+* **Aplicación móvil **es aquella desarrollada especialmente para ser ejecutada en dispositivos móviles como un teléfono.
 * **BackOffice:** Parte del sistema encargada de automatizar todo lo referente desde el punto de vista del restaurante.
-* **Comensal:** .
+* **Comensal:** Persona que come con otras en el mismo lugar, especialmente en la misma mesa.
 * **FrontOffice:** Parte del sistema encargada de automatizar todo lo referente desde el punto de vista del cliente.
 * **Gestión:** Se refiere al desarrollo completo de las operaciones CRUD, es decir Agregar, Consultar, Modificar y Eliminar y dependiendo del caso Activar e Desactivar.
-* **Geoposición:** .
-* **Menú:** .
-* **Mesas:** .
-* **Módulo:** .
-* **Recomendaciones del día:** .
-* **Restaurante:** .
-* **Sistema:** .
-* **Sub-sistema:** .
+* **Geoposición:** Posición de un objeto en el mapa, esta se expresa en latitud y longitud.
+* **Menú:** Es un documento ofrecido en los restaurantes en el que se muestra a los clientes una secuencia o lista de posibles opciones disponibles para un cliente.
+* **Mesa:**  Lugar de un restaurante donde se sientan a comer una o varias personas.
+* **Módulo:** Es un software que agrupa un conjunto de subprogramas , estructuras de datos y funcionalidades de un sistema. Los módulos son unidades que pueden ser compiladas por separado y los hace reusables y permite que múltiples programadores trabajen en diferentes módulos en forma simultánea. En este caso el sistema se divide en 9 modulos.
+* **Recomendaciones del día:** Plato preparado especialmente por el chef del restaurante el mismo de dia.
+* **Restaurante:** Establecimiento en el que se preparan y sirven comidas.
+* **Sistema:** Es un conjunto de partes o elementos organizadas y relacionadas que interactúan entre sí para lograr un objetivo. Los sistemas reciben (entrada) datos, energía o materia del ambiente y proveen (salida) información, energía o materia.
+* **Sub-sistema:**  Es un conjunto de elemento interrelacionados que, en sí mismo, es un sistema, pero a la vez es parte de un sistema superior.
 
 
 ## 1.4 Referencias
