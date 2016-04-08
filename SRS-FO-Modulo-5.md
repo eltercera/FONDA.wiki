@@ -36,24 +36,22 @@
 ***
 | Identificador | FONDA_CU_FO_5_2 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 2 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| Caso de uso | Mostrar las ordenes por mesa |
+| **Precondición** | Conexión de red.<br> Pedir Cierre de Cuenta. |
+| **Condición final de éxito** | Realizar Pago |
+| **Condición Final de Fallo** | No se muestra el detalle.
+| **Actor(es) Primario(s)** | Sistema |
+| Disparador | El usuario pide el cierre de la cuenta. |
 
 ##### Escenario Principal de Éxito 
-* 1. Paso 1.
-* 2. Paso 2.
-* 3. Paso 3. El Caso de uso termina.
+* 1. El sistema deberá  Mostrar las ordenes por mesa.
+* 2. El sistema permitirá que se realice el pago. El Caso de uso termina.
 
 ##### Extensiones
-* 2.1 Extension 1 del paso 2.
- * 2.1.1 Paso 1
- * 2.1.2 Paso 2
-* 2.2 Extension 2 del paso 2.
- * 2.2.1 Paso 1
+* 1.1 No se muestra el detalle de las ordenes.
+ * 1.1.1 El sistema muestra un mensaje informativo “La mesa no posee ordenes”.
+* 2.1 No se permite realizar el pago de la orden.
+ * 2.1.1 El sistema muestra un mensaje informativo “No se puede ir al siguente paso”.
 
 ***
 | Identificador | FONDA_CU_FO_5_3 |
