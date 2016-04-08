@@ -26,7 +26,7 @@
 | Disparador | El usuario realiza la orden. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario Seleccionar la opción “Ordenes” →”Cerrar Cuenta”
+* 1. El usuario Selecciona la opción “Ordenes” →”Cerrar Cuenta”
 * 2. El sistema despliega los detalles de la orden por mesa. El Caso de uso termina.
 
 ##### Extensiones
@@ -51,7 +51,7 @@
 * 1.1 No se muestra el detalle de las ordenes.
  * 1.1.1 El sistema muestra un mensaje informativo “La mesa no posee ordenes”.
 * 2.1 No se permite realizar el pago de la orden.
- * 2.1.1 El sistema muestra un mensaje informativo “No se puede ir al siguente paso”.
+ * 2.1.1 El sistema muestra un mensaje informativo “No se puede ir al siguiente paso”.
 
 ***
 | Identificador | FONDA_CU_FO_5_3 |
