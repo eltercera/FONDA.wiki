@@ -18,24 +18,20 @@
 
 | Identificador | FONDA_CU_FO_5_1 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 1 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| Caso de uso | Pedir Cierre de Cuenta |
+| **Precondición** | Conexión de red <br> Registro de Orden |
+| **Condición final de éxito** | Mostrar las ordenes por mesa. |
+| **Condición Final de Fallo** | No se muestran las ordenes.
+| **Actor(es) Primario(s)** | Usuario |
+| Disparador | Seleccionar la opción “Ordenes” →”Cerrar Cuenta”  |
 
 ##### Escenario Principal de Éxito 
-* 1. Paso 1.
-* 2. Paso 2.
-* 3. Paso 3. El Caso de uso termina.
+* 1. El usuario Seleccionar la opción “Ordenes” →”Cerrar Cuenta”
+* 2. El sistema despliega los detalles de la orden por mesa. El Caso de uso termina.
 
 ##### Extensiones
-* 2.1 Extension 1 del paso 2.
- * 2.1.1 Paso 1
- * 2.1.2 Paso 2
-* 2.2 Extension 2 del paso 2.
- * 2.2.1 Paso 1
+* 1.1 No se puede cerrar la cuenta.
+ * 1.1.1 El sistema muestra un mensaje informativo “La cuenta no puede ser cerrada”.
 
 ***
 | Identificador | FONDA_CU_FO_5_2 |
