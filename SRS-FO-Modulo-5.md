@@ -23,7 +23,7 @@
 | **Condición final de éxito** | Mostrar las ordenes por mesa. |
 | **Condición Final de Fallo** | No se muestran las ordenes.
 | **Actor(es) Primario(s)** | Usuario |
-| Disparador | Seleccionar la opción “Ordenes” →”Cerrar Cuenta”  |
+| Disparador | El usuario realiza la orden. |
 
 ##### Escenario Principal de Éxito 
 * 1. El usuario Seleccionar la opción “Ordenes” →”Cerrar Cuenta”
