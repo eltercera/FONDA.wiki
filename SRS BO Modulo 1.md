@@ -28,53 +28,68 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 
 #### 3.1.1.3 Casos de uso
 
-| Identificador | FONDA_CU_BO_1_1 |
-|-------------:|:------------|
-| **Caso de uso** | Nombre el caso de uso 1 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| **Disparador** | El usuario ingresa a la página. |
-
-##### Escenario Principal de Éxito
-* 1. Paso 1.
-* 2. Paso 2.
-* 3. Paso 3. El Caso de uso termina.
-
-##### Extensiones
-* 2.1 Extension 1 del paso 2.
- * 2.1.1 Paso 1
- * 2.1.2 Paso 2
-* 2.2 Extension 2 del paso 2.
- * 2.2.1 Paso 1
-
-***
 | Identificador | FONDA_CU_BO_1_2 |
 |-------------:|:------------|
-| **Caso de uso** | Nombre el caso de uso 2 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| **Disparador** | El usuario ingresa a la página. |
+| Caso de uso | Inicio de Sesión |
+| **Precondición** | Conexión de red.<br> Ingresar a la página de inicio del sistema. |
+| **Condición final de éxito** | El usuario Ingresara exitosamente. |
+| **Condición Final de Fallo** | Error, el usuario no podrá ingresar. |
+| **Actor(es) Primario(s)** | Usuario |
+| Disparador | El usuario ingresa a la página e ingresa sus datos intentando iniciar sesión. |
 
-##### Escenario Principal de Éxito
-* 1. Paso 1.
-* 2. Paso 2.
-* 3. Paso 3. El Caso de uso termina.
+##### Escenario Principal de Éxito 
+* 1. El usuario ingresa cedula y contraseña.
+* 2. El usuario le da click al inicio de sesión.
+* 3. El sistema valida que los datos suministrados sean correctos permitiendo el ingreso. 
+* 4. EL sistema muestra la interfaz correspondiente según el rol. El Caso de uso termina.
 
 ##### Extensiones
-* 2.1 Extension 1 del paso 2.
- * 2.1.1 Paso 1
- * 2.1.2 Paso 2
-* 2.2 Extension 2 del paso 2.
- * 2.2.1 Paso 1
+* 2.1 El usuario no llena los campos solicitados.
+ *2.1.1 El sistema muestra un mensaje de error solicitando completar los campos necesarios .
+*3.1 El usuario introduce un numero de cedula y/o contraseña inválidos.
+ *3.1.2 .El sistema muestra un mensaje de error  indicando que la cedula y/o la contraseña no son correctos.
 
 ***
 | Identificador | FONDA_CU_BO_1_3 |
 |-------------:|:------------|
-| **Caso de uso** | Nombre el caso de uso 3 |
+| Caso de uso | Cerrar Sesión |
+| **Precondición** | Conexión de red .<br> El usuario  inicio sesión exitosamente  |
+| **Condición final de éxito** | El usuario Cierra  exitosamente  su sesión|
+| **Condición Final de Fallo** | Error, el usuario no podrá cerrar sesión 
+| **Actor(es) Primario(s)** | Usuario |
+| Disparador | El usuario da click al botón cerrar sesión . |
+
+##### Escenario Principal de Éxito 
+* 1. El usuario  hace click en el botón cerrar sección .
+* 2. El sistema redirección al usuario a la ventana de inicio de sección. El Caso de uso termina.
+* 3. Paso 3. El Caso de uso termina.
+
+##### Extensiones
+* 1.1 El Sistema no pudo cerrar sección.
+* 1.1.1 El sistema muestra un mensaje de error al no poder cerrar la sección.
+
+***
+| Identificador | FONDA_CU_BO_1_10 |
+|-------------:|:------------|
+| Caso de uso | Listar Roles y privilegios del Usuario |
+| **Precondición** | Conexión de red .<br> El usuario  inicio sesión exitosamente<br> El usuario debe tener rol de administrador  |
+| **Condición final de éxito** | El usuario puede ver la lista de usuarios con su rol y sus privilegios  |
+| **Condición Final de Fallo** |  El sistema por error no permite visualizar la lista de usuarios 
+| **Actor(es) Primario(s)** | Usuario |
+| Disparador | El usuario ingresa a la página. |
+
+##### Escenario Principal de Éxito 
+* 1. el usuario da click al botón de listar usuarios.
+* 2. el sistema  muestra la pantalla con la lista de usuarios con sus respectivo rol y privilegio.
+
+
+##### Extensiones
+* 1.1 El Sistema no pudo mostrar la lista de usuarios .
+ * 1.1.1 El sistema muestra un mensaje de error al no poder mostrar lista de usuarios.
+***
+| Identificador | FONDA_CU_BO_1_X |
+|-------------:|:------------|
+| **Caso de uso** | Nombre el caso de uso X |
 | **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
 | **Condición final de éxito** | Descripción de la conficion final de éxito |
 | **Condición Final de Fallo** | Descripción de la conficion final de fallo
