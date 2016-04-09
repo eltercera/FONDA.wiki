@@ -39,7 +39,7 @@
 ***
 | Identificador | FONDA_CU_FO_5_1 |
 |-------------:|:------------|
-| Caso de uso | Mostrar las ordenes por mesa |
+| Caso de uso | Consultar historial de ordenes por mesa |
 | **Precondición** | Conexión de red.<br> Pedir Cierre de Cuenta. |
 | **Condición final de éxito** | Realizar Pago |
 | **Condición Final de Fallo** | No se muestra el detalle.
