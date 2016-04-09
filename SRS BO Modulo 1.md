@@ -5,7 +5,7 @@
 ### 3.1.1 BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad
 
 #### 3.1.1.1 Propósito
-El proposito es prueba
+Este módulo brindará  las  herramientas necesarias para realizar los registros de usuarios y permitirá mediante el rol asociado a dicho usuario con sus privilegios establecer las diversas operaciones a las cuales tendrá acceso una vez ingrese al sistema.
 #### 3.1.1.2 Requerimientos funcionales
 
 | Identificador | Requerimiento | Prioridad |
