@@ -6,7 +6,7 @@
 
 #### 3.1.5.1 Propósito
 
-Este módulo proveerá al usuario los medios para registrar una cuenta de usuario, ingresar en la aplicación con dicha cuenta y modificar los datos de su perfil. También proveerá al sistema los mecanismo de autenticación y validación de los usuarios. 
+Este módulo proveerá al usuario los medios para registrar una cuenta de usuario, ingresar en la aplicación con dicha cuenta y modificar los datos de su perfil. También proveerá al sistema los mecanismo de autenticación y validación de los usuarios.
 
 #### 3.1.5.2 Requerimientos funcionales
 
@@ -28,7 +28,7 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 | **Actor(es) Primario(s)** | Usuario |
 | **Disparador** | El usuario da click en el link de Solicitud de registro |
 
-##### Escenario Principal de Éxito 
+##### Escenario Principal de Éxito
 * 1. El usuario inserta su correo, contraseña y la confirmación de la contraseña. Procede a dar click en el botón de continuar.
 * 2. La aplicación móvil enviá los datos del usuario al servicio web.
 * 3. El servicio web asienta los datos del usuario en la base de datos, con estatus inactivo.
@@ -57,7 +57,7 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 | **Actor(es) Primario(s)** | Usuario |
 | **Disparador** | Inicio de la aplicación |
 
-##### Escenario Principal de Éxito 
+##### Escenario Principal de Éxito
 * 1. El usuario ingresa los datos de la cuenta y presiona el botón de acceder.
 * 2. La aplicación enviá los datos al servicio web.
 * 3. El servidor web verifica que los datos estén correctos.
@@ -77,24 +77,94 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 ***
 | Identificador | FONDA_CU_FO_1_3 |
 |-------------:|:------------|
-| **Caso de uso** | Nombre el caso de uso 3 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| **Disparador** | El usuario ingresa a la página. |
+| **Caso de uso** | Confirmación de cuenta del usuario |
+| **Precondición** | Caso de uso Registro de cuenta de usuario realizado |
+| **Condición final de éxito** | Activación de la cuenta |
+| **Condición Final de Fallo** | No se activa la cuenta
+| **Actor(es) Primario(s)** | Usuario |
+| **Disparador** | El usuario presiona el link de confirmación |
 
-##### Escenario Principal de Éxito 
+##### Escenario Principal de Éxito
+* 1. La aplicación captura la información del link de confirmación.
+* 2. La aplicación enviá al servicio web la solicitud de activación de la cuenta de usuario.
+* 3. El servicio web responde con el token de activación.
+* 4. La aplicación guarda los datos en el sistema local del teléfono.
+* 5. La aplicación ingresa a la ventana principal. El caso de uso termina.
+
+
+##### Extensiones
+* 2.1) La aplicación no logra establecer conexión con el servicio web.
+	* 2.1.1) La aplicación muestra un mensaje de notificación al usuario.
+
+***
+| Identificador | FONDA_CU_FO_1_4 |
+|-------------:|:------------|
+| **Caso de uso** | Cierre de sesión de usuario |
+| **Precondición** | Caso de uso Inicio de sesión de usuario realizado |
+| **Condición final de éxito** | Cierre de la sesión de usuario en el dispositivo móvil |
+| **Condición Final de Fallo** | No se cierra la sesión del usuario en el dispositivo móvil.
+| **Actor(es) Primario(s)** | Usuario |
+| **Disparador** | El usuario presiona el botón de cierre de sesión. |
+
+##### Escenario Principal de Éxito
 * 1. Paso 1.
 * 2. Paso 2.
 * 3. Paso 3. El Caso de uso termina.
 
 ##### Extensiones
-* 2.1 Extension 1 del paso 2.
- * 2.1.1 Paso 1
- * 2.1.2 Paso 2
-* 2.2 Extension 2 del paso 2.
- * 2.2.1 Paso 1
+* 1.1) La aplicación no logra establecer conexión con el servicio web.
+
+***
+| Identificador | FONDA_CU_FO_1_5 |
+|-------------:|:------------|
+| **Caso de uso** | Modificación de perfil de usuario |
+| **Precondición** | Caso de uso Inicio de sesión de usuario realizado |
+| **Condición final de éxito** | Cambio de los datos del usuario. |
+| **Condición Final de Fallo** | No se cambian los datos del usuario
+| **Actor(es) Primario(s)** | Usuario |
+| **Disparador** | El usuario selecciona la opción de modificar su perfil. |
+
+##### Escenario Principal de Éxito
+* 1. El usuario modifica la información de los datos a cambiar.
+* 2. La aplicación enviá al servicio web la solicitud de cambio de información de usuario.
+* 3. El servicio web asienta las modificaciones.
+* 4. El servicio web responde con la de confirmación de los cambios
+* 5. La aplicación muestra el mensaje de confirmación. El caso de uso termina.
+
+
+##### Extensiones
+* 1.1) El usuario inserto datos incorrectos.
+	* 1.1.1) La aplicación móvil alerta los campos inválidos.
+* 2.1) La aplicación no logra establecer conexión con el servicio web.
+	* 2.1.1) La aplicación muestra un mensaje de notificación al usuario.
+* 3.1) El servicio web no asienta las modificaciones.
+	* 3.1.1) El servicio web responde a la aplicación con el error encontrado.
+	* 3.1.2) La aplicación notifica al usuario el error.
+
+	***
+	| Identificador | FONDA_CU_FO_1_6 |
+	|-------------:|:------------|
+	| **Caso de uso** | Recuperación de contraseña |
+	| **Precondición** | La aplicación móvil no debe tener asociada una cuenta de usuario |
+	| **Condición final de éxito** | Cambio de contraseña |
+	| **Condición Final de Fallo** | No se realiza el cambio de contraseña
+	| **Actor(es) Primario(s)** | Usuario |
+	| **Disparador** | El usuario selecciona la opción de recuperar contraseña |
+
+	##### Escenario Principal de Éxito
+	* 1. La aplicación enviá al servicio web la solicitud de recuperación de contraseña
+	* 2. El servicio web valida el correo asociado a la solicitud.
+	* 3. El servicio web enviá una contraseña generada al correo del usuario.
+	* 4. El servicio web responde a la aplicación con un mensaje de envió al correo.
+	* 5. La aplicación muestra el mensaje al usuario. El caso de uso termina.
+
+
+	##### Extensiones
+	* 1.1) La aplicación no logra establecer conexión con el servicio web.
+		* 1.1.1) La aplicación muestra un mensaje de notificación al usuario.
+	* 2.1) El servicio web no valida el correo.
+		* 2.1.1) El servicio web responde a la aplicación con el error encontrado.
+		* 2.1.2) La aplicación notifica al usuario el error.
 
 --------------------------------------------------------------------------------------------------------------------
 |[3.1.4 BackOffice - Módulo 4](SRS-BO-Modulo-4)|[Índice](SRS-Index)|[3.1.6 FrontOffice - Módulo 2](SRS-FO-Modulo-2)|
