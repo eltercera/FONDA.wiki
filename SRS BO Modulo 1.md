@@ -45,9 +45,9 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 
 ##### Extensiones
 * 2.1 El usuario no llena los campos solicitados.
- *2.1.1 El sistema muestra un mensaje de error solicitando completar los campos necesarios .
+ *2.1.1 El sistema muestra un mensaje de error solicitando completar los campos necesarios
 *3.1 El usuario introduce un numero de cedula y/o contraseña inválidos.
- *3.1.2 .El sistema muestra un mensaje de error  indicando que la cedula y/o la contraseña no son correctos.
+ *3.1.2 .El sistema muestra un mensaje de error  indicando que la cedula y/o la contraseña no son correctos
 
 ***
 | Identificador | FONDA_CU_BO_1_3 |
@@ -66,7 +66,7 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 
 ##### Extensiones
 * 1.1 El Sistema no pudo cerrar sección.
-* 1.1.1 El sistema muestra un mensaje de error al no poder cerrar la sección.
+ * 1.1.1 El sistema muestra un mensaje de error al no poder cerrar la sección.
 
 ***
 | Identificador | FONDA_CU_BO_1_10 |
