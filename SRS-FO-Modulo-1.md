@@ -93,8 +93,8 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 
 
 ##### Extensiones
-* 2.1) La aplicación no logra establecer conexión con el servicio web.
-	* 2.1.1) La aplicación muestra un mensaje de notificación al usuario.
+* 2.1 La aplicación no logra establecer conexión con el servicio web.
+	* 2.1.1 La aplicación muestra un mensaje de notificación al usuario.
 
 ***
 | Identificador | FONDA_CU_FO_1_4 |
@@ -107,12 +107,14 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 | **Disparador** | El usuario presiona el botón de cierre de sesión. |
 
 ##### Escenario Principal de Éxito
-* 1. Paso 1.
-* 2. Paso 2.
-* 3. Paso 3. El Caso de uso termina.
+* 1. La aplicación solicita al servicio web inhabilitar el token de sesión.
+* 2. El servicio web responde con la confirmación de la solicitud.
+* 3. La aplicación elimina el token sesión.
+* 4. La aplicación muestra la vista de inicio. El caso de uso termina
 
 ##### Extensiones
-* 1.1) La aplicación no logra establecer conexión con el servicio web.
+* 1.1 La aplicación no logra establecer conexión con el servicio web.
+	* 1.1.1 La aplicacion mostrara el mensaje de error de conexión.	 
 
 ***
 | Identificador | FONDA_CU_FO_1_5 |
@@ -133,39 +135,58 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 
 
 ##### Extensiones
-* 1.1) El usuario inserto datos incorrectos.
-	* 1.1.1) La aplicación móvil alerta los campos inválidos.
-* 2.1) La aplicación no logra establecer conexión con el servicio web.
-	* 2.1.1) La aplicación muestra un mensaje de notificación al usuario.
-* 3.1) El servicio web no asienta las modificaciones.
-	* 3.1.1) El servicio web responde a la aplicación con el error encontrado.
-	* 3.1.2) La aplicación notifica al usuario el error.
+* 1.1 El usuario inserto datos incorrectos.
+	* 1.1.1 La aplicación móvil alerta los campos inválidos.
+* 2.1 La aplicación no logra establecer conexión con el servicio web.
+	* 2.1.1 La aplicación muestra un mensaje de notificación al usuario.
+* 3.1 El servicio web no asienta las modificaciones.
+	* 3.1.1 El servicio web responde a la aplicación con el error encontrado.
+	* 3.1.2 La aplicación notifica al usuario el error.
 
 	***
-	| Identificador | FONDA_CU_FO_1_6 |
-	|-------------:|:------------|
-	| **Caso de uso** | Recuperación de contraseña |
-	| **Precondición** | La aplicación móvil no debe tener asociada una cuenta de usuario |
-	| **Condición final de éxito** | Cambio de contraseña |
-	| **Condición Final de Fallo** | No se realiza el cambio de contraseña
-	| **Actor(es) Primario(s)** | Usuario |
-	| **Disparador** | El usuario selecciona la opción de recuperar contraseña |
+| Identificador | FONDA_CU_FO_1_6 |
+|-------------:|:------------|
+| **Caso de uso** | Recuperación de contraseña |
+| **Precondición** | La aplicación móvil no debe tener asociada una cuenta de usuario |
+| **Condición final de éxito** | Cambio de contraseña |
+| **Condición Final de Fallo** | No se realiza el cambio de contraseña
+| **Actor(es) Primario(s)** | Usuario |
+| **Disparador** | El usuario selecciona la opción de recuperar contraseña |
 
-	##### Escenario Principal de Éxito
-	* 1. La aplicación enviá al servicio web la solicitud de recuperación de contraseña
-	* 2. El servicio web valida el correo asociado a la solicitud.
-	* 3. El servicio web enviá una contraseña generada al correo del usuario.
-	* 4. El servicio web responde a la aplicación con un mensaje de envió al correo.
-	* 5. La aplicación muestra el mensaje al usuario. El caso de uso termina.
+##### Escenario Principal de Éxito
+* 1. La aplicación enviá al servicio web la solicitud de recuperación de contraseña
+* 2. El servicio web valida el correo asociado a la solicitud.
+* 3. El servicio web enviá una contraseña generada al correo del usuario.
+* 4. El servicio web responde a la aplicación con un mensaje de envió al correo.
+* 5. La aplicación muestra el mensaje al usuario. El caso de uso termina.
 
+##### Extensiones
+* 1.1 La aplicación no logra establecer conexión con el servicio web.
+	* 1.1.1 La aplicación muestra un mensaje de notificación al usuario.
+* 2.1 El servicio web no valida el correo.
+	* 2.1.1 El servicio web responde a la aplicación con el error encontrado.
+	* 2.1.2 La aplicación notifica al usuario el error.
 
-	##### Extensiones
-	* 1.1) La aplicación no logra establecer conexión con el servicio web.
-		* 1.1.1) La aplicación muestra un mensaje de notificación al usuario.
-	* 2.1) El servicio web no valida el correo.
-		* 2.1.1) El servicio web responde a la aplicación con el error encontrado.
-		* 2.1.2) La aplicación notifica al usuario el error.
+	***
+| Identificador | FONDA_CU_FO_1_7 |
+|-------------:|:------------|
+| **Caso de uso** | Cambio de estatus de la cuenta de usuario |
+| **Precondición** | Caso de uso Inicio de sesión de usuario realizado |
+| **Condición final de éxito** | Cambio de estatus en la cuenta |
+| **Condición Final de Fallo** | No se realiza el cambio de estatus |
+| **Actor(es) Primario(s)** | Usuario |
+| **Disparador** | El usuario selecciona la opción de cambio de estatus |
 
+##### Escenario Principal de Éxito
+* 1. La aplicación enviá al servicio web la solicitud de cambio de estatus.
+* 2. El servicio web realiza el cambio del estatus.
+* 3. El servicio web enviá el token de confirmación.
+* 4. La aplicación muestra un mensaje al usuario.
+* 5. La aplicación cierra la sesión del usuario. El caso de uso termina.
+
+##### Extensiones
+* 1.1 La aplicación no logra establecer conexión con el servicio web.
+	* 1.1.1 La aplicación muestra un mensaje de notificación al usuario.
 --------------------------------------------------------------------------------------------------------------------
 |[3.1.4 BackOffice - Módulo 4](SRS-BO-Modulo-4)|[Índice](SRS-Index)|[3.1.6 FrontOffice - Módulo 2](SRS-FO-Modulo-2)|
 |----------------------------------------------|-------------------|-----------------------------------------------|
