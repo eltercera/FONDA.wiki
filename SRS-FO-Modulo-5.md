@@ -13,7 +13,7 @@
 |:-------------:|:--------------|:---------:|
 | FONDA_RF_FO_5_1 | El sistema deberá mostrar el monto total y el detalle de las ordenes por mesa. | Alta |
 | FONDA_RF_FO_5_2 | El sistema deberá manejar el registro de pago por tarjeta de crédito. | Alta |
-| FONDA_RF_FO_5_3 | El sistema deberá manejar el registro del porcentaje de propinas. | Alta |
+| FONDA_RF_FO_5_3 | El sistema deberá manejar el registro del porcentaje de propinas. | Media |
 | FONDA_RF_FO_5_4 | El sistema deberá procesar el pago de la orden. | Alta |
 | FONDA_RF_FO_5_5 | El sistema deberá manejar el registro de los pagos realizados. | Alta |
 
