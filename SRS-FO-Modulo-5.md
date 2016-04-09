@@ -5,6 +5,7 @@
 ### 3.1.9 FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes
 
 #### 3.1.9.1 Propósito
+El propósito del Módulo 5 para el FrontOffice es gestionar el pago de las órdenes por mesa de los clientes, con el fin de que el usuario pueda procesar el pago de la orden y consultar el historial de pagos realizados. Donde el usuario y el sistema son los principales actores. 
 
 #### 3.1.9.2 Requerimientos funcionales
 
