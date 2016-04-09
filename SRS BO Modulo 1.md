@@ -62,7 +62,7 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 ##### Escenario Principal de Éxito 
 * 1. El usuario  hace click en el botón cerrar sección .
 * 2. El sistema redirección al usuario a la ventana de inicio de sección. El Caso de uso termina.
-* 3. Paso 3. El Caso de uso termina.
+
 
 ##### Extensiones
 * 1.1 El Sistema no pudo cerrar sección.
@@ -86,6 +86,7 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 ##### Extensiones
 * 1.1 El Sistema no pudo mostrar la lista de usuarios .
  * 1.1.1 El sistema muestra un mensaje de error al no poder mostrar lista de usuarios.
+
 ***
 | Identificador | FONDA_CU_BO_1_X |
 |-------------:|:------------|
