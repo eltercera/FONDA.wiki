@@ -67,22 +67,22 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 ##### Extensiones
 * 1.1 El Sistema no pudo cerrar sección.
  * 1.1.1 El sistema muestra un mensaje de error al no poder cerrar la sección.
- 
+
  ***
 | Identificador | FONDA_CU_BO_1_7 |
 |-------------:|:------------|
-| **Caso de uso** | Crear un Rol  |
+| **Caso de uso** | Crear un rol  |
 | **Precondición** | Conexión de red.<br> El usuario  inicio sesión exitosamente. <br> El usuario debe tener rol de administrador.  |
 | **Condición final de éxito** | El usuario creo exitosamente el rol.  |
-| **Condición Final de Fallo** | El usuario no consigue crear un Rol.	
+| **Condición Final de Fallo** | El usuario no consigue crear un rol.	
 | **Actor(es) Primario(s)** | Usuario |
-| **Disparador** | El usuario le da click a crear nuevo Rol. |
+| **Disparador** | El usuario le da click a crear nuevo rol. |
 
 ##### Escenario Principal de Éxito
-* 1. El sistema despliega la interfaz de creación de Rol (Nombre, Descripción).
-* 2. El usuario introduce los datos para crear Rol.
+* 1. El sistema despliega la interfaz de creación de rol (Nombre, Descripción).
+* 2. El usuario introduce los datos para crear rol.
 * 3. El usuario presiona aceptar.
-* 4. El sistema muestra un mensaje indicando que el Rol se creó exitosamente, El Caso de uso termina.
+* 4. El sistema muestra un mensaje indicando que el rol se creó exitosamente, El Caso de uso termina.
 
 ##### Extensiones
 * 3.1 El usuario no ingresa los campos solicitados.
@@ -103,6 +103,8 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 * 2. el sistema despliega la lista de privilegios.
 * 3. El administrador escoge un privilegio.
 * 4. El administrado presiona agregar.
+
+
 ##### Extensiones
 * 2.1 El sistema despliega lista vacía ya que posee todos los privilegios.
  * 2.1.1 El usuario presiona cancelar, el caso de uso termina. 
@@ -111,7 +113,7 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 ***
 | Identificador | FONDA_CU_BO_1_10 |
 |-------------:|:------------|
-| Caso de uso | Listar Roles y privilegios del Usuario. |
+| Caso de uso | Listar roles y privilegios del Usuario. |
 | **Precondición** | Conexión de red.<br> El usuario  inicio sesión exitosamente.<br> El usuario debe tener rol de administrador.  |
 | **Condición final de éxito** | El usuario puede ver la lista de usuarios con su rol y sus privilegios.  |
 | **Condición Final de Fallo** |  El sistema por error no permite visualizar la lista de usuarios. 
