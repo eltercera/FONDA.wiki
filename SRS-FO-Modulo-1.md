@@ -13,7 +13,7 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 | Identificador | Requerimiento | Prioridad |
 |:-------------:|:--------------|:---------:|
 | FONDA_RF_FO_1_1 | El sistema deberá permitir el registro de una cuenta de usuario | Alta |
-| FONDA_RF_FO_1_2 | El sistema deberá asentar la sesión de una cuenta de usuario | Alta |
+| FONDA_RF_FO_1_2 | El sistema deberá asentar la sesión de una cuenta de usuario en el dispositivo móvil | Alta |
 | FONDA_RF_FO_1_3 | El sistema deberá solicitar por medio de un correo electrónico la activación de la cuenta de usuario | Alta |
 | FONDA_RF_FO_1_4 | El sistema deberá comprobar el inicio de sesión de solo una cuenta de usuario a la vez | Media |
 | FONDA_RF_FO_1_5 | El sistema deberá permitir al usuario modificar su perfil | Media |
