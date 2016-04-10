@@ -20,12 +20,12 @@ Este módulo proveera a los usuarios del sistema los medios para gestionar la ca
 
 | Identificador | FONDA_CU_BO_4_1 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 1 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| **Caso de uso** | Apertura de la Caja |
+| **Precondición** | El usuario debe ser de tipo empleado. |
+| **Condición final de éxito** | El usuario realiza efectivamente la apertura de la Caja. |
+| **Condición Final de Fallo** | El usuario no logra aperturar la Caja. |
+| **Actor(es) Primario(s)** | Usuario empleado <br> Usuario administrador |
+| **Disparador** | El usuario selecciona dentro de su sesion la opcion "abrir caja" |
 
 ##### Escenario Principal de Éxito 
 * 1. Paso 1.
