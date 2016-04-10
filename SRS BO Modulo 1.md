@@ -53,14 +53,14 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 | Identificador | FONDA_CU_BO_1_3 |
 |-------------:|:------------|
 | Caso de uso | Cerrar Sesión |
-| **Precondición** | Conexión de red .<br> El usuario  inicio sesión exitosamente  |
-| **Condición final de éxito** | El usuario Cierra  exitosamente  su sesión|
-| **Condición Final de Fallo** | Error, el usuario no podrá cerrar sesión 
+| **Precondición** | Conexión de red.<br> El usuario  inicio sesión exitosamente.  |
+| **Condición final de éxito** | El usuario Cierra  exitosamente  su sesión.|
+| **Condición Final de Fallo** | Error, el usuario no podrá cerrar sesión. 
 | **Actor(es) Primario(s)** | Usuario |
-| Disparador | El usuario da click al botón cerrar sesión . |
+| Disparador | El usuario da click al botón cerrar sesión. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario  hace click en el botón cerrar sección .
+* 1. El usuario  hace click en el botón cerrar sección.
 * 2. El sistema redirección al usuario a la ventana de inicio de sección. El Caso de uso termina.
 
 
@@ -68,45 +68,68 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 * 1.1 El Sistema no pudo cerrar sección.
  * 1.1.1 El sistema muestra un mensaje de error al no poder cerrar la sección.
 
-***
-| Identificador | FONDA_CU_BO_1_10 |
-|-------------:|:------------|
-| Caso de uso | Listar Roles y privilegios del Usuario |
-| **Precondición** | Conexión de red .<br> El usuario  inicio sesión exitosamente<br> El usuario debe tener rol de administrador  |
-| **Condición final de éxito** | El usuario puede ver la lista de usuarios con su rol y sus privilegios  |
-| **Condición Final de Fallo** |  El sistema por error no permite visualizar la lista de usuarios 
-| **Actor(es) Primario(s)** | Usuario |
-| Disparador | El usuario ingresa a la página. |
-
-##### Escenario Principal de Éxito 
-* 1. el usuario da click al botón de listar usuarios.
-* 2. el sistema  muestra la pantalla con la lista de usuarios con sus respectivo rol y privilegio.
-
-
-##### Extensiones
-* 1.1 El Sistema no pudo mostrar la lista de usuarios .
- * 1.1.1 El sistema muestra un mensaje de error al no poder mostrar lista de usuarios.
- 
-***
+ ***
 | Identificador | FONDA_CU_BO_1_7 |
 |-------------:|:------------|
-| **Caso de uso** | Crear un Rol  |
-| **Precondición** | Conexión de red .<br> El usuario  inicio sesión exitosamente <br> El usuario debe tener rol de administrador  |
-| **Condición final de éxito** | El usuario creo exitosamente el rol  |
-| **Condición Final de Fallo** | El usuario no consigue crear un Rol.	
+| **Caso de uso** | Crear un rol  |
+| **Precondición** | Conexión de red.<br> El usuario  inicio sesión exitosamente. <br> El usuario debe tener rol de administrador.  |
+| **Condición final de éxito** | El usuario creo exitosamente el rol.  |
+| **Condición Final de Fallo** | El usuario no consigue crear un rol.	
 | **Actor(es) Primario(s)** | Usuario |
-| **Disparador** | El usuario le da click a crear nuevo Rol. |
+| **Disparador** | El usuario le da click a crear nuevo rol. |
 
 ##### Escenario Principal de Éxito
-* 1. El sistema despliega la interfaz de creación de Rol (Nombre, Descripción).
-* 2. El usuario introduce los datos para crear Rol.
+* 1. El sistema despliega la interfaz de creación de rol (Nombre, Descripción).
+* 2. El usuario introduce los datos para crear rol.
 * 3. El usuario presiona aceptar.
-* 4. El sistema muestra un mensaje indicando que el Rol se creó exitosamente, El Caso de uso termina.
+* 4. El sistema muestra un mensaje indicando que el rol se creó exitosamente, El Caso de uso termina.
 
 ##### Extensiones
 * 3.1 El usuario no ingresa los campos solicitados.
  * 3.1.1 El sistema muestra un mensaje  solicitando completar los campos necesarios.
+
 ***
+| Identificador | FONDA_CU_BO_1_8 |
+|-------------:|:------------|
+| **Caso de uso** | Agregar privilegio a un usuario.|
+| **Precondición** | Conexión de red.<br> El usuario  inicio sesión exitosamente.<br> El usuario debe tener rol de administrador.  |
+| **Condición final de éxito** | Es agregado el privilegio exitosamente. |
+| **Condición Final de Fallo** | No se pudo agregar privilegio. 	
+| **Actor(es) Primario(s)** |  Usuario  |
+| **Disparador** | El administrador le da click agregar privilegio.  |
+
+##### Escenario Principal de Éxito
+* 1. El  administrador selecciona  agregar privilegio en un usuario .
+* 2. el sistema despliega la lista de privilegios.
+* 3. El administrador escoge un privilegio.
+* 4. El administrado presiona agregar.
+
+
+##### Extensiones
+* 2.1 El sistema despliega lista vacía ya que posee todos los privilegios.
+ * 2.1.1 El usuario presiona cancelar, el caso de uso termina. 
+
+
+***
+| Identificador | FONDA_CU_BO_1_10 |
+|-------------:|:------------|
+| Caso de uso | Listar roles y privilegios del Usuario. |
+| **Precondición** | Conexión de red.<br> El usuario  inicio sesión exitosamente.<br> El usuario debe tener rol de administrador.  |
+| **Condición final de éxito** | El usuario puede ver la lista de usuarios con su rol y sus privilegios.  |
+| **Condición Final de Fallo** |  El sistema por error no permite visualizar la lista de usuarios. 
+| **Actor(es) Primario(s)** | Usuario |
+| Disparador | El usuario ingresa a la página. |
+
+##### Escenario Principal de Éxito 
+* 1. El usuario da click al botón de listar usuarios.
+* 2. El sistema  muestra la pantalla con la lista de usuarios con sus respectivo rol y privilegio.
+
+
+##### Extensiones
+* 1.1 El Sistema no pudo mostrar la lista de usuarios.
+ * 1.1.1 El sistema muestra un mensaje de error al no poder mostrar lista de usuarios.
+
+ ***
 | Identificador | FONDA_CU_BO_1_X |
 |-------------:|:------------|
 | **Caso de uso** | Nombre el caso de uso X |
