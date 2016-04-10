@@ -6,15 +6,19 @@
 
 #### 3.1.4.1 Propósito
 
-Este módulo proveera a los usuarios del sistema los medios para gestionar la caja del restaurante, como realizar los pagos de sus pedidos, facturación, entre otros.
+Este módulo proveera a los usuarios del sistema los medios para gestionar la caja del restaurante,<br> como realizar los pagos de sus pedidos, facturación, entre otros.
 
 #### 3.1.4.2 Requerimientos funcionales
 
 | Identificador | Requerimiento | Prioridad |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_4_1 | El sistema deberá ... | Alta |
-| FONDA_RF_BO_4_2 | El sistema deberá ... | Media |
-| FONDA_RF_BO_4_3 | El sistema deberá ... | Baja |
+| FONDA_RF_BO_4_1 | El sistema debera permitir la apertura de la caja <br> y el cierre de la misma. | Alta |
+| FONDA_RF_BO_4_2 | El sistema debera permitir la creacion de la factura al cierre de la orden. | Alta |
+| FONDA_RF_BO_4_3 | El sistema debera permitir la consulta de la factura. | Media |
+| FONDA_RF_BO_4_4 | El sistema debera permitir la anular la factura en caso de modificacion. | Media |
+| FONDA_RF_BO_4_5 | El sistema debera permitir el pago de la orden | Alta |
+| FONDA_RF_BO_4_6 | El sistema debera permitir crear la orden. | Alta |
+| FONDA_RF_BO_4_7 | El sistema debera permitir editar la orden. | Alta |
 
 #### 3.1.4.3 Casos de uso####
 
