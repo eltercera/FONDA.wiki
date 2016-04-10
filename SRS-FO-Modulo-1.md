@@ -192,6 +192,7 @@ Este módulo proveerá al usuario los medios para registrar una cuenta de usuari
 ##### Extensiones
 * 1.1 La aplicación no logra establecer conexión con el servicio web.
 	* 1.1.1 La aplicación muestra un mensaje de notificación al usuario.
+	
 --------------------------------------------------------------------------------------------------------------------
 |[3.1.4 BackOffice - Módulo 4](SRS-BO-Modulo-4)|[Índice](SRS-Index)|[3.1.6 FrontOffice - Módulo 2](SRS-FO-Modulo-2)|
 |----------------------------------------------|-------------------|-----------------------------------------------|
