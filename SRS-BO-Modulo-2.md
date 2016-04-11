@@ -6,33 +6,42 @@
 
 #### 3.1.2.1 Propósito
 
+El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consultar, agregar, modificar, activar o desactivar restaurantes, también se encargará de la gestión de mesas, se podrá consultar, agregar, modificar y activar o desactivar mesas. Se manejará el número de comensales en el restaurante y su geoposición. Éste módulo será usado por un usuario administrador dentro del restaurante.
+
+
 #### 3.1.2.2 Requerimientos funcionales
 
 | Identificador | Requerimiento | Prioridad |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_2_1 | El sistema deberá agregar restaurantes.| Alta |
-| FONDA_RF_BO_2_2 | El sistema deberá consultar restaurantes.| Alta |
-| FONDA_RF_BO_2_3 | El sistema deberá activar restaurantes.| Alta |
-| FONDA_RF_BO_2_4 |El sistema deberá desactivar restaurantes.| Media |
-| FONDA_RF_BO_2_5 | El sistema deberá ... | Baja |
+| FONDA_RF_BO_2_1 | El sistema deberá permitir agregar nuevos restaurantes.| Alta |
+| FONDA_RF_BO_2_2 | El sistema deberá permitir actualizar los datos de los restaurantes registrados.| Media |
+| FONDA_RF_BO_2_3 | El sistema deberá permitir activar o desactivar restaurantes registrados.| Baja |
+| FONDA_RF_BO_2_4 |El sistema deberá permitir agregar nuevas mesas en un restaurante.| Alta |
+| FONDA_RF_BO_2_5 | El sistema deberá permitir actualizar los datos de las mesas en los restaurantes registrados. | Media |
+| FONDA_RF_BO_2_6 | El sistema deberá permitir activar o desactivar las mesas de un restaurante. | Alta |
+| FONDA_RF_BO_2_7 | El sistema deberá permitir consultar las mesas de un restaurante. | Media |
+| FONDA_RF_BO_2_8 | El sistema deberá detectar cuando un comensal llegue a un restaurante. | Alta |
 
 #### 3.1.2.3 Casos de uso
 
 | Identificador | FONDA_CU_BO_2_1 |
 |-------------:|:------------|
-| Caso de uso | Crear restaurante |
-| **Precondición** | El usuario ingresa al sistema con el rol de gerente|
-| **Condición final de éxito** | Se creó el restaurante|
-| **Condición Final de Fallo** | No se pudo crear el restaurante
-| **Actor(es) Primario(s)** | Usuario |
-| Disparador | El usuario selecciona el botón de crear restaurante|
+| Caso de uso | Crear nuevo restaurante. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de restaurantes. |
+| **Condición final de éxito** | Se registra satisfactoriamente un nuevo restaurante. |
+| **Condición Final de Fallo** | El sistema falla al registrar un nuevo restaurante.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario selecciona la opción de "Nuevo restaurante" en la sección de gestión de restaurantes. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario ingresa al sistema
-* 2. El usuario selecciona crear restaurate
-* 3. El usuario llena los datos 
-* 4. El usuario selecciona acceptar
-* 5. El sistema informa que la operación se realizó con éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de restaurantes.
+* 3. Seleccionar la opción "Nuevo restaurante".
+* 4. Llenar todos los campos requeridos del nuevo restaurante.
+* 5. Seleccionar el botón de "Finalizar".
+* 6. Se listan los restaurantes registrados.
+* 7. Se muestran los restaurantes registrados.
+* 8. El CU termina.
 
 ##### Extensiones
 * 3.1 El usuario no ingresa los datos obligatorios o los ingresa incorrectamente
