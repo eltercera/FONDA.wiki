@@ -22,12 +22,13 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 
 | Identificador | FONDA_CU_BO_3_1 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 1 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| Caso de uso | Agregar Platillo al menú |
+| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe loggearse |
+| **Condición final de éxito** | El platillo fue agregado con éxito al menú del restaurant |
+| **Condición Final de Fallo** | no se pudo agregar el platillo al menú
+| **Actor(es) Primario(s)** | Administrador del restaurant|
+| Disparador | El usuario ingresa a la función de agregar platillo al menú. |
+
 
 ##### Escenario Principal de Éxito 
 * 1. Paso 1.
