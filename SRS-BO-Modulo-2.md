@@ -44,53 +44,140 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 * 8. El CU termina.
 
 ##### Extensiones
-* 3.1 El usuario no ingresa los datos obligatorios o los ingresa incorrectamente
- * 3.1.1 El sistema informa que debe ingresar todos los datos y en el formato correcto
+* 4.1 El usuario no ingresa los datos obligatorios o los ingresa incorrectamente
+ * 4.1.1 El sistema informa que debe ingresar todos los datos requeridos y en el formato correcto
 
 ***
 | Identificador | FONDA_CU_BO_2_2 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 2 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| Caso de uso | Editar restaurante. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de restaurantes. |
+| **Condición final de éxito** | Se edita satisfactoriamente un restaurante. |
+| **Condición Final de Fallo** | El sistema falla al editar un restaurante.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario selecciona la opción de "Editar restaurante" en la sección de gestión de restaurantes. |
 
 ##### Escenario Principal de Éxito 
-* 1. Paso 1.
-* 2. Paso 2.
-* 3. Paso 3. El Caso de uso termina.
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de restaurantes.
+* 3. Seleccionar la opción "Editar restaurante".
+* 4. Edita la información deseada del restaurante.
+* 5. Seleccionar el botón de "Finalizar".
+* 6. El CU termina.
 
 ##### Extensiones
-* 2.1 Extension 1 del paso 2.
- * 2.1.1 Paso 1
- * 2.1.2 Paso 2
-* 2.2 Extension 2 del paso 2.
- * 2.2.1 Paso 1
+* 4.1 El usuario no ingresa los datos obligatorios o los ingresa incorrectamente
+ * 4.1.1 El sistema informa que debe ingresar todos los datos requeridos y en el formato correcto
 
 ***
 | Identificador | FONDA_CU_BO_2_3 |
 |-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 3 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
+| Caso de uso | Activar restaurante. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de restaurantes. |
+| **Condición final de éxito** | Se activa satisfactoriamente un restaurante. |
+| **Condición Final de Fallo** | El sistema falla al activar un restaurante.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario selecciona la opción de "Activar restaurante" en la sección de gestión de restaurantes. |
 
 ##### Escenario Principal de Éxito 
-* 1. Paso 1.
-* 2. Paso 2.
-* 3. Paso 3. El Caso de uso termina.
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de restaurantes.
+* 3. Seleccionar la opción "Activar restaurante".
+* 4. El CU termina.
+
+***
+| Identificador | FONDA_CU_BO_2_4 |
+|-------------:|:------------|
+| Caso de uso | Desactivar restaurante. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de restaurantes. |
+| **Condición final de éxito** | Se desactiva satisfactoriamente un restaurante. |
+| **Condición Final de Fallo** | El sistema falla al desactivar un restaurante.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario selecciona la opción de "Desactivar restaurante" en la sección de gestión de restaurantes. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de restaurantes.
+* 3. Seleccionar la opción "Desactivar restaurante".
+* 4. El CU termina.
+
+***
+| Identificador | FONDA_CU_BO_2_5 |
+|-------------:|:------------|
+| Caso de uso | Crear nueva mesa. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de mesas. |
+| **Condición final de éxito** | Se registra satisfactoriamente una nueva mesa. |
+| **Condición Final de Fallo** | El sistema falla al registrar una nueva mesa.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario selecciona la opción de "Nueva mesa" en la sección de gestión de mesas. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de mesas.
+* 3. Seleccionar la opción "Nueva mesa".
+* 4. Llenar todos los campos requeridos del nuevo mesa.
+* 5. Seleccionar el botón de "Finalizar".
+* 6. Se listan los mesas registrados.
+* 7. Se muestran los mesas registrados.
+* 8. El CU termina.
 
 ##### Extensiones
-* 2.1 Extension 1 del paso 2.
- * 2.1.1 Paso 1
- * 2.1.2 Paso 2
-* 2.2 Extension 2 del paso 2.
- * 2.2.1 Paso 1
+* 4.1 El usuario no ingresa los datos obligatorios o los ingresa incorrectamente
+ * 4.1.1 El sistema informa que debe ingresar todos los datos requeridos y en el formato correcto
 
+***
+| Identificador | FONDA_CU_BO_2_6 |
+|-------------:|:------------|
+| Caso de uso | Editar mesa. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de mesas. |
+| **Condición final de éxito** | Se edita satisfactoriamente una mesa. |
+| **Condición Final de Fallo** | El sistema falla al editar una mesa.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario selecciona la opción de "Editar mesa" en la sección de gestión de mesas. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de mesas.
+* 3. Seleccionar la opción "Editar mesas".
+* 4. Edita la información deseada del mesa.
+* 5. Seleccionar el botón de "Finalizar".
+* 6. El CU termina.
+
+##### Extensiones
+* 4.1 El usuario no ingresa los datos obligatorios o los ingresa incorrectamente
+ * 4.1.1 El sistema informa que debe ingresar todos los datos requeridos y en el formato correcto
+
+***
+| Identificador | FONDA_CU_BO_2_7 |
+|-------------:|:------------|
+| Caso de uso | Activar mesa. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de mesas. |
+| **Condición final de éxito** | Se activa satisfactoriamente una mesa. |
+| **Condición Final de Fallo** | El sistema falla al activar una mesa.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario selecciona la opción de "Activar mesa" en la sección de gestión de mesas. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de mesas.
+* 3. Seleccionar la opción "Activar mesa".
+* 4. El CU termina.
+
+***
+| Identificador | FONDA_CU_BO_2_8 |
+|-------------:|:------------|
+| Caso de uso | Desactivar mesa. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de mesas. |
+| **Condición final de éxito** | Se desactiva satisfactoriamente una mesa. |
+| **Condición Final de Fallo** | El sistema falla al desactivar una restaumesarante.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario selecciona la opción de "Desactivar mesa" en la sección de gestión de mesas. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de mesas.
+* 3. Seleccionar la opción "Desactivar mesas".
+* 4. El CU termina.
 -------------------------------------------------------------------------------------------------------------------
 |[3.1.1 BackOffice - Módulo 1](SRS-BO-Modulo-1)|[Índice](SRS-Index)|[3.1.3 BackOffice - Módulo 3](SRS-BO-Modulo-3)|
 |----------------------------------------------|-------------------|----------------------------------------------|
