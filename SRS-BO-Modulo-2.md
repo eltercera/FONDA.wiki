@@ -179,6 +179,51 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 * 3. Seleccionar la opción "Desactivar mesas".
 * 4. El CU termina.
 
+***
+| Identificador | FONDA_CU_BO_2_9 |
+|-------------:|:------------|
+| Caso de uso | Consultar restaurantes. |
+| **Precondición** | Iniciar sesión con rol administrador.<br> Ingresar en la sección de gestión de restaurantes. |
+| **Condición final de éxito** | Se mostrará satisfactoriamente . |
+| **Condición Final de Fallo** | El sistema no puene listar lo restaurantes.
+| **Actor(es) Primario(s)** | Usuario administrador |
+| Disparador | El usuario ingresa en la gestión de restaurantes. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de restaurantes.
+* 3. El CU termina.
+
+***
+| Identificador | FONDA_CU_BO_2_10 |
+|-------------:|:------------|
+| Caso de uso | Consultar restaurante. |
+| **Precondición** | Iniciar sesión con rol gerente.<br> Ingresar en la sección de gestión de restaurantes. |
+| **Condición final de éxito** | Se mostrará satisfactoriamente . |
+| **Condición Final de Fallo** | El sistema no puene listar los restaurantes.
+| **Actor(es) Primario(s)** | Usuario gerente|
+| Disparador | El usuario ingresa en la gestión de restaurantes. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de restaurantes.
+* 3. El CU termina.
+
+***
+| Identificador | FONDA_CU_BO_2_11 |
+|-------------:|:------------|
+| Caso de uso | Geolocalización. |
+| **Precondición** | Iniciar sesión con rol gerente.<br> Ingresar en la sección de gestión de restaurantes. |
+| **Condición final de éxito** | Se mostrará satisfactoriamente . |
+| **Condición Final de Fallo** | El sistema no puene listar los restaurantes.
+| **Actor(es) Primario(s)** | Usuario gerente|
+| Disparador | El usuario ingresa en la gestión de restaurantes. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador.
+* 2. Dirigirse a la sección de gestión de restaurantes.
+* 3. El CU termina.
+
 -------------------------------------------------------------------------------------------------------------------
 |[3.1.1 BackOffice - Módulo 1](SRS-BO-Modulo-1)|[Índice](SRS-Index)|[3.1.3 BackOffice - Módulo 3](SRS-BO-Modulo-3)|
 |----------------------------------------------|-------------------|----------------------------------------------|
