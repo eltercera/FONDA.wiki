@@ -178,7 +178,7 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 * 2. Dirigirse a la sección de gestión de mesas.
 * 3. Seleccionar la opción "Desactivar mesas".
 * 4. El CU termina.
-***
+
 -------------------------------------------------------------------------------------------------------------------
 |[3.1.1 BackOffice - Módulo 1](SRS-BO-Modulo-1)|[Índice](SRS-Index)|[3.1.3 BackOffice - Módulo 3](SRS-BO-Modulo-3)|
 |----------------------------------------------|-------------------|----------------------------------------------|
