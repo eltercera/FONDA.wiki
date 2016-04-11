@@ -10,9 +10,11 @@
 
 | Identificador | Requerimiento | Prioridad |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_2_1 | El sistema deberá ... | Alta |
-| FONDA_RF_BO_2_2 | El sistema deberá ... | Media |
-| FONDA_RF_BO_2_3 | El sistema deberá ... | Baja |
+| FONDA_RF_BO_2_1 | El sistema deberá agregar restaurantes.| Alta |
+| FONDA_RF_BO_2_2 | El sistema deberá consultar restaurantes.| Alta |
+| FONDA_RF_BO_2_3 | El sistema deberá activar restaurantes.| Alta |
+| FONDA_RF_BO_2_4 |El sistema deberá desactivar restaurantes.| Media |
+| FONDA_RF_BO_2_5 | El sistema deberá ... | Baja |
 
 #### 3.1.2.3 Casos de uso
 
