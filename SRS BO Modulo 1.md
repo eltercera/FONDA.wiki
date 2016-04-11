@@ -12,21 +12,21 @@ Este módulo brindará  las  herramientas necesarias para realizar los registros
 |:-------------:|:--------------|:---------:|
 | FONDA_RF_BO_1_1 | El Sistema deberá permitir el registro de un nuevo usuario. | Alta |
 | FONDA_RF_BO_1_2 | El sistema deberá permitir el inicio de sesión del usuario. | Alta |
-| FONDA_RF_BO_1_3 | El sistema deberá permitir cerrar la sesión al usuario. | Alta |
-| FONDA_RF_BO_1_4 | El sistema deberá permitir la consulta de usuarios registrados | Media |
-| FONDA_RF_BO_1_5 | El Sistema deberá permitir la modificación de los datos de un usuario | Media |
-| FONDA_RF_BO_1_6 | El Sistema deberá permitir la desactivación de un usuario. | Alta |
+| FONDA_RF_BO_1_3 | El sistema deberá permitir cerrar la sesión al usuario. | Media |
+| FONDA_RF_BO_1_4 | El sistema deberá permitir la consulta de usuarios registrados | Alta |
+| FONDA_RF_BO_1_5 | El Sistema deberá permitir la modificación de los datos de un usuario | Alta |
+| FONDA_RF_BO_1_6 | El Sistema deberá permitir la desactivación de un usuario. | Media |
 | FONDA_RF_BO_1_7 | El sistema deberá permitir al usuario restablecer la contraseña. | Media |
-| FONDA_RF_BO_1_8 | El Sistema deberá permitir la activación de un usuario. | Alta |
-| FONDA_RF_BO_1_9 | El sistema deberá permitir crear un nuevo rol. | Alta |
+| FONDA_RF_BO_1_8 | El Sistema deberá permitir la activación de un usuario. | Media |
+| FONDA_RF_BO_1_9 | El sistema deberá permitir crear un nuevo rol. | Baja |
 | FONDA_RF_BO_1_10 | El sistema deberá permitir a los administradores modificar (agregar y eliminar) los privilegio de un usuario. | Alta |
 | FONDA_RF_BO_1_11 | El sistema deberá permitir el despliegue de las opciones del menú de acuerdo al rol del usuario. | Alta |
 | FONDA_RF_BO_1_12 | El sistema deberá permitir a los administradores consultar la lista de los roles registrados.| Alta |
-| FONDA_RF_BO_1_13 | El sistema deberá permitir el cambio de rol. | Media |
+| FONDA_RF_BO_1_13 | El sistema deberá permitir el cambio de rol. | Alta |
 | FONDA_RF_BO_1_14 | El  sistema deberá permitir el cambio de Status de un rol. | Media |
 | FONDA_RF_BO_1_15 | El sistema deberá permitir crear un privilegio nuevo. | Media |
-| FONDA_RF_BO_1_16 | El sistema deberá permitir consultar los privilegios existentes. | Media |
-| FONDA_RF_BO_1_17 | El sistema deberá permitir modificar un privilegio nuevo. | Media |
+| FONDA_RF_BO_1_16 | El sistema deberá permitir consultar los privilegios existentes. | Alta |
+| FONDA_RF_BO_1_17 | El sistema deberá permitir modificar un privilegio . | Media |
 
 
 #### 3.1.1.3 Casos de uso
