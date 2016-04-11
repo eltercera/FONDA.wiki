@@ -21,7 +21,7 @@
 | Identificador | FONDA_CU_BO_2_1 |
 |-------------:|:------------|
 | Caso de uso | Crear restaurante |
-| **Precondición** | El usuario ingresa al sistema con el rol de gerente<br> Confición 2 del caso de uso |
+| **Precondición** | El usuario ingresa al sistema con el rol de gerente|
 | **Condición final de éxito** | Se creó el restaurante|
 | **Condición Final de Fallo** | No se pudo crear el restaurante
 | **Actor(es) Primario(s)** | Usuario |
