@@ -114,6 +114,8 @@ El desarrollo de este módulo tiene como finalidad encontrar los restaurantes se
 * 2.1 Error de conexión
  * 2.1.1 La aplicación pierde la información al momento de escribir la palabra clave.
  * 2.1.2 Regresar y presionar de nuevo Buscar Restaurante.
+
+
 ---------------------------------------------------------------------------------------------------------------------
 |[3.1.6 FrontOffice - Módulo 2](SRS-FO-Modulo-2)|[Índice](SRS-Index)|[3.1.8 FrontOffice - Módulo 4](SRS-FO-Modulo-4)|
 |-----------------------------------------------|-------------------|-----------------------------------------------|
