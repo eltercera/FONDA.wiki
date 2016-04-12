@@ -24,7 +24,7 @@
 
 #### Módulo 1: Módulo para el registro y autenticación de usuarios.
 
-![Caso de Uso - Registro y Autentificación] (images/dcu_fo_1_1.png)
+![Caso de Uso - Registro y Autentificación](images/DCU_FO_1_1.png)
 
 #### Módulo 2: Módulo para el registro de restaurantes favoritos.
 
