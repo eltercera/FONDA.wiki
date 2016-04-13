@@ -28,7 +28,7 @@
 
 #### Módulo 2: Módulo para el registro de restaurantes favoritos.
 
-
+![Caso de Uso - Restaurantes Favoritos](images/DCU_FO_2_1.png)
 
 #### Módulo 3: Módulo para la búsqueda de restaurantes.
 
