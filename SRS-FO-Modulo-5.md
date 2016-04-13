@@ -137,6 +137,28 @@ El propósito del Módulo 5 para el FrontOffice es gestionar el pago de las órd
 * 2.2 Extension 2 del paso 2.
  * 2.2.1 Paso 1
 
+
+***
+| Identificador | FONDA_CU_FO_5_6 |
+|-------------:|:------------|
+| Caso de uso | Consultar el historial de pagos de la orden |
+| **Precondición** | Conexión de red. <br> Registro de usuario. <br> Realizar el pago de la cuenta. |
+| **Condición final de éxito** | Visualización del registro de los pagos realizados por el cliente |
+| **Condición Final de Fallo** | No se muestra el historial de los pagos realizados por el cliente.
+| **Actor(es) Primario(s)** | Usuario|
+| Disparador | El actor selecciona la opción de “Menú”  Órdenes”  “Consultar Mis Pagos”. |
+
+##### Escenario Principal de Éxito 
+* 1. El actor selecciona la opción “Menú”  “Órdenes”  “Consultar Mis Pagos”.
+* 2. El sistema despliega una lista con todos los pagos de cuentas cargados del usuario.
+* 3. El actor presiona en el pago que desea consultar.
+* 4. El sistema muestra los datos de los pagos a cuentas, como el monto cancelado, fecha y hora de realización del pago, nombre del restaurant y datos del usuario. El Caso de uso termina.
+
+##### Extensiones
+* 1.1 El actor presiona el botón de regreso.
+ * 1.1.1 Se regresa a la página de consultar el historial de pagos de cuentas. El CU termina.
+
+
 ---------------------------------------------------------------------
 |[3.1.8 FrontOffice - Módulo 1](SRS-FO-Modulo-1)|[Índice](SRS-Index)|
 |-----------------------------------------------|-------------------|
