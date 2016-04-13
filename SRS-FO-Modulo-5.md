@@ -80,7 +80,7 @@ El propósito del Módulo 5 para el FrontOffice es gestionar el pago de las órd
 ***
 | Identificador | FONDA_CU_FO_5_3 |
 |-------------:|:------------|
-| Caso de uso | Dejar Propina |
+| Caso de uso | Registro de Propina |
 | **Precondición** | Conexión de red <br> Realizar Pago |
 | **Condición final de éxito** | Añadir o no propina a la cuenta a pagar. |
 | **Condición Final de Fallo** | No se puede realizar la operación.
