@@ -12,7 +12,7 @@ Este módulo suministrará al cliente los medios para reservar una mesa en un re
 
 | Identificador | Requerimiento | Prioridad |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_FO_4_1 | El sistema deberá facilitarle al usuario un formulario donde él pueda seleccionar la fecha y hora de reserva y el número de comensales. | Alta |
+| FONDA_RF_FO_4_1 | El sistema deberá facilitarle al usuario un formulario donde él pueda seleccionar la fecha, hora y el número de comensales, para la reservación. | Alta |
 | FONDA_RF_FO_4_2 | El sistema deberá proporcionar al cliente, una lista de todas las reservaciones activas. | Media |
 | FONDA_RF_FO_4_3 | El sistema deberá detectar la llegada del cliente al restaurante y notificarle si su mesa está lista. | Alta |
 
@@ -20,7 +20,7 @@ Este módulo suministrará al cliente los medios para reservar una mesa en un re
 
 | Identificador | FONDA_CU_FO_4_1 |
 |-------------:|:------------|
-| Caso de uso | Facilitar al usuario un formulario de reserva |
+| Caso de uso | Realizar reservación por el cliente |
 | **Precondición** | Haberse logueado en la aplicación y/o registrarse en el sistema.<br> El cliente deberá tener conexión a internet. |
 | **Condición final de éxito** |El cliente podrá seleccionar fecha, hora y número de comensales y logrará reservar en el restaurante determinado exitosamente. |
 | **Condición Final de Fallo** | El cliente no logró reservar.
