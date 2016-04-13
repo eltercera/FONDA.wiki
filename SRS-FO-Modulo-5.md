@@ -116,29 +116,6 @@ El propósito del Módulo 5 para el FrontOffice es gestionar el pago de las órd
 
 
 ***
-| Identificador | FONDA_CU_FO_5_3 |
-|-------------:|:------------|
-| Caso de uso | Nombre el caso de uso 3 |
-| **Precondición** | Condición 1 del caso de uso.<br> Confición 2 del caso de uso |
-| **Condición final de éxito** | Descripción de la conficion final de éxito |
-| **Condición Final de Fallo** | Descripción de la conficion final de fallo
-| **Actor(es) Primario(s)** | Actor 1<br>Actor 2 |
-| Disparador | El usuario ingresa a la página. |
-
-##### Escenario Principal de Éxito 
-* 1. Paso 1.
-* 2. Paso 2.
-* 3. Paso 3. El Caso de uso termina.
-
-##### Extensiones
-* 2.1 Extension 1 del paso 2.
- * 2.1.1 Paso 1
- * 2.1.2 Paso 2
-* 2.2 Extension 2 del paso 2.
- * 2.2.1 Paso 1
-
-
-***
 | Identificador | FONDA_CU_FO_5_6 |
 |-------------:|:------------|
 | Caso de uso | Consultar el historial de pagos de la orden |
