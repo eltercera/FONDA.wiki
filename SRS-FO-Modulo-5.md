@@ -116,7 +116,7 @@ El propósito del Módulo 5 para el FrontOffice es gestionar el pago de las órd
 
 
 ***
-| Identificador | FONDA_CU_FO_5_6 |
+| Identificador | FONDA_CU_FO_5_5 |
 |-------------:|:------------|
 | Caso de uso | Consultar el historial de pagos de la orden |
 | **Precondición** | Conexión de red. <br> Registro de usuario. <br> Realizar el pago de la cuenta. |
