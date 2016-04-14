@@ -123,13 +123,13 @@ El propósito del Módulo 5 para el FrontOffice es gestionar el pago de las órd
 | **Condición final de éxito** | Visualización del registro de los pagos realizados por el cliente |
 | **Condición Final de Fallo** | No se muestra el historial de los pagos realizados por el cliente.
 | **Actor(es) Primario(s)** | Usuario|
-| Disparador | El actor selecciona la opción de “Menú”->  Órdenes” -> “Consultar Mis Pagos”. |
+| Disparador | El actor selecciona la opción de “Menú” → Órdenes” → “Consultar Mis Pagos”. |
 
 ##### Escenario Principal de Éxito 
-* 1. El actor selecciona la opción “Menú”-> “Órdenes” -> “Consultar Mis Pagos”.
+* 1. El actor selecciona la opción “Menú” →  “Órdenes” →  “Consultar Mis Pagos”.
 * 2. El sistema despliega una lista con todos los pagos de cuentas cargados del usuario.
 * 3. El actor presiona en el pago que desea consultar.
-* 4. El sistema muestra los datos de los pagos a cuentas, como el monto cancelado, fecha y hora de realización del pago, nombre del restaurant y datos del usuario. El Caso de uso termina.
+* 4. El sistema muestra los datos de los pagos a cuentas, como el monto cancelado, fecha y hora de realización del pago, nombre del restaurante y datos del usuario. El Caso de uso termina.
 
 ##### Extensiones
 * 1.1 El actor presiona el botón de regreso.
