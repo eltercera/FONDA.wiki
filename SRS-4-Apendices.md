@@ -41,6 +41,6 @@
 
 #### Módulo 4: Módulo de reserva de mesa y arribo al restaurante.
 
-![Caso de Uso - Restaurantes Favoritos](images/DCU_FO_4_1.png)
+![Caso de Uso - Reservas Restaurante](images/DCU_FO_4_1.png)
 
 #### Módulo 5: Módulo para la gestión y pago de órdenes.
