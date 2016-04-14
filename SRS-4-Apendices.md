@@ -37,7 +37,7 @@
 
 #### Módulo 3: Módulo para la búsqueda de restaurantes.
 
-
+![Caso de Uso - Restaurantes Favoritos](images/DCU_FO_3_1.png)
 
 #### Módulo 4: Módulo de reserva de mesa y arribo al restaurante.
 
