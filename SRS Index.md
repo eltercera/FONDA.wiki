@@ -24,3 +24,5 @@
   * [3.1.7 FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes](SRS-FO-Modulo-3)
   * [3.1.8 FrontOffice - Módulo 4: Módulo de reserva de mesa y arribo al restaurante](SRS-FO-Modulo-4)
   * [3.1.9 FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes](SRS-FO-Modulo-5)
+* [4 Apéndices](SRS-4-Apendices)
+ * [4.1 Diagramas Casos de Uso](SRS-4-Apendices#41-diagramas-casos-de-uso)
