@@ -37,7 +37,7 @@
 
 #### Módulo 3: Módulo para la búsqueda de restaurantes.
 
-![Caso de Uso - Gestión menú](images/DCU_BO_3.png)
+
 
 #### Módulo 4: Módulo de reserva de mesa y arribo al restaurante.
 
