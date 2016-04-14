@@ -1,6 +1,6 @@
-|[3.1.8 FrontOffice - Módulo 1](SRS-FO-Modulo-1)|[Índice](SRS-Index)|
-|-----------------------------------------------|-------------------|
----------------------------------------------------------------------
+|[3.1.8 FrontOffice - Módulo 4](SRS-FO-Modulo-4)|[Índice](SRS-Index)|[4 Apéndices](SRS-4-Apendices)|
+|-----------------------------------------------|-------------------|------------------------------|
+----------------------------------------------------------------------------------------------------
 
 ### 3.1.9 FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes
 
@@ -136,6 +136,6 @@ El propósito del Módulo 5 para el FrontOffice es gestionar el pago de las órd
  * 1.1.1 Se regresa a la página de consultar el historial de pagos de cuentas. El CU termina.
 
 
----------------------------------------------------------------------
-|[3.1.8 FrontOffice - Módulo 1](SRS-FO-Modulo-1)|[Índice](SRS-Index)|
-|-----------------------------------------------|-------------------|
+|[3.1.8 FrontOffice - Módulo 4](SRS-FO-Modulo-4)|[Índice](SRS-Index)|[4 Apéndices](SRS-4-Apendices)|
+|-----------------------------------------------|-------------------|------------------------------|
+----------------------------------------------------------------------------------------------------

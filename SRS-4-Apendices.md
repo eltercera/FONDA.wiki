@@ -1,6 +1,10 @@
-﻿# 1 Apéndices
+﻿|[3.1.9 FrontOffice - Módulo 5](SRS-FO-Modulo-5)|[Índice](SRS-Index)|
+|-----------------------------------------------|-------------------|
+---------------------------------------------------------------------
 
-## 1.1 Diagramas Casos de Uso
+# 4 Apéndices
+
+## 4.1 Diagramas Casos de Uso
 
 ### BackOffice
 
@@ -44,3 +48,7 @@
 ![Caso de Uso - Reservas Restaurante](images/DCU_FO_4_1.png)
 
 #### Módulo 5: Módulo para la gestión y pago de órdenes.
+
+|[3.1.9 FrontOffice - Módulo 5](SRS-FO-Modulo-5)|[Índice](SRS-Index)|
+|-----------------------------------------------|-------------------|
+---------------------------------------------------------------------
