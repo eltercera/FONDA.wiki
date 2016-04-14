@@ -50,6 +50,8 @@
 
 #### Módulo 5: Módulo para la gestión y pago de órdenes.
 
+![Caso de Uso - Gestión y Pago de la orden](images/DCU_FO_5_1.png)
+
 |[3.1.9 FrontOffice - Módulo 5](SRS-FO-Modulo-5)|[Índice](SRS-Index)|
 |-----------------------------------------------|-------------------|
 ---------------------------------------------------------------------
