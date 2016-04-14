@@ -109,8 +109,8 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 
 ##### Extensiones
 * 2.1 El usuario administrador deja campos vacíos.
-	*2.1.2 El sistema muestra un mensaje solicitando llenar el/los campo(s) vacío(s).
-	*2.1.3 El usuario administrador llena el/los campo(s) vacío(s).
+	*     2.1.2 El sistema muestra un mensaje solicitando llenar el/los campo(s) vacío(s).
+	*     2.1.3 El usuario administrador llena el/los campo(s) vacío(s).
 
 ***
 | Identificador | FONDA_CU_BO_3_6 |
