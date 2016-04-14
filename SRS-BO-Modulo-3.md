@@ -75,10 +75,9 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 * 6. El usuario administrador debe seleccionar el botón aceptar para subir los cambios del platillo al menú.
 
 ##### Extensiones
-* 1.1 El sistema muestra un mensaje solicitando que selecciones el menú a que le quieres modificar el platillo.
 * 2.1 El usuario administrador deja campos vacíos.
-	*2.1.2 El sistema muestra un mensaje solicitando llenar el/los campo(s) vacío(s).
-	*2.1.3 El usuario administrador llena el/los campo(s) vacío(s).
+	*     2.1.2 El sistema muestra un mensaje solicitando llenar el/los campo(s) vacío(s).
+	*     2.1.3 El usuario administrador llena el/los campo(s) vacío(s).
 
 ***
 | Identificador | FONDA_CU_BO_3_4 |
