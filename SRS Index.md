@@ -12,7 +12,6 @@
  * [2.2 Funciones del producto](SRS-2-Descripcion-general#22-funciones-del-producto)
  * [2.3 Características de los usuarios](SRS-2-Descripcion-general#23-características-de-los-usuarios)
  * [2.4 Restricciones](SRS-2-Descripcion-general#24-restricciones)
- * [2.5 Suposiciones y dependencias](SRS-2-Descripcion-general#25-suposiciones-y-dependencias)
 * [3 Especificación de requerimientos](SRS-3-Especificacion-de-requerimientos#3-especificación-de-requerimientos)
  * [3.1 Módulos del sistema](SRS-3-Especificacion-de-requerimientos#31-módulos-del-sistema)
   * [3.1.1 BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad](SRS-BO-Modulo-1)
