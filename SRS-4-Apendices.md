@@ -19,7 +19,7 @@
 
 #### Módulo 3: Módulo para la gestión de menú, recomendaciones y precios.
 
-![Caso de Uso - Gestión de Restaurantes](images/DCU_BO_3.png)
+
 
 #### Módulo 4: Módulo para la gestión de caja.
 
