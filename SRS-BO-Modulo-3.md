@@ -23,14 +23,14 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 | Identificador | FONDA_CU_BO_3_1 |
 |-------------:|:------------|
 | Caso de uso | Agregar Platillo | 
-| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe loggearse |
+| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe iniciar sesión |
 | **Condición final de éxito** | El platillo fue agregado con éxito a la categoría del restaurant |
 | **Condición Final de Fallo** | no se pudo agregar el platillo a la catgoría del menú
 | **Actor(es) Primario(s)** | Administrador del restaurant|
 | Disparador | El usuario ingresa a la función de agregar platillo. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario administrador del restaurante debe loggearse.
+* 1. El usuario administrador del restaurante debe iniciar sesión.
 * 2. El usuario administrador debe seleccionar la opción  agregar platillo.
 * 3. El usuario administrador debe agregar nombre, descripción, precio, foto del platillo y la categoría del menú.
 * 4. El sistema verifica la información suministrada.
@@ -46,28 +46,28 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 | Identificador | FONDA_CU_BO_3_2 |
 |-------------:|:------------|
 | Caso de uso | Ver Categoría del menú|
-| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe loggearse. <br> la categoría del menú debe tener platillos agregados.|
+| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe iniciar sesión. <br> la categoría del menú debe tener platillos agregados.|
 | **Condición final de éxito** | El usuario administrador del restaurante puede visualizar la categoría del menú con sus respectivos platos.|
 | **Condición Final de Fallo** | El usuario administrador del restaurante no puede visualizar la categoría del menú con sus platillos.
 | **Actor(es) Primario(s)** | Administrador del restaurant|
 | Disparador | El usuario ingresa a la función de ver menú. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario administrador del restaurante debe loggearse.
+* 1. El usuario administrador del restaurante debe iniciar sesión.
 * 2. El usuario administrador debe seleccionar la opción de ver categoría.  
 
 ***
 | Identificador | FONDA_CU_BO_3_3 |
 |-------------:|:------------|
 | Caso de uso | Modificar Platillo | 
-| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe loggearse. <br> El restaurante debe tener agregados platillos a la categoría del menú. |
+| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe iniciar sesión. <br> El restaurante debe tener agregados platillos a la categoría del menú. |
 | **Condición final de éxito** | El platillo fue modificado con éxito en la categoría del menú del restaurant |
 | **Condición Final de Fallo** | no se pudo modificar el platillo en la categoría del menú
 | **Actor(es) Primario(s)** | Administrador del restaurant|
 | Disparador | El usuario ingresa a la función de modificar platillo. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario administrador del restaurante debe loggearse.
+* 1. El usuario administrador del restaurante debe iniciar sesión.
 * 2. El usuario administrador debe seleccionar la opción de modificar platillo.
 * 3. El usuario administrador debe seleccionar la categoría del menú donde quiere modificar platillo.
 * 4. El usuario administrador debe seleccionar el platillo que quiere modificar.
@@ -83,14 +83,14 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 | Identificador | FONDA_CU_BO_3_4 |
 |-------------:|:------------|
 | Caso de uso | Sugerencias del día | 
-| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe loggearse. <br> El menú debe tener platillos agregados.|
+| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe iniciar sesión. <br> El menú debe tener platillos agregados.|
 | **Condición final de éxito** | El usuario administrador del restaurante puede o no sugerir un platillo en el menú del restaurante.|
 | **Condición Final de Fallo** | El usuario administrador del restaurante no pudo realizar cambios en la sugerencia del menú del restaurante.
 | **Actor(es) Primario(s)** | Administrador del restaurant|
 | Disparador | El usuario ingresa a la función de ver categoría. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario administrador del restaurante debe loggearse.
+* 1. El usuario administrador del restaurante debe iniciar sesión.
 * 2. El usuario administrador debe seleccionar la opción de ver categoría. 
 * 3. El usuario administrador debe ubicar el platillo que quiere sugerir. 
 * 4. El usuario administrador debe marcar la opción sugerencia del día en el platillo.
@@ -99,14 +99,14 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 | Identificador | FONDA_CU_BO_3_5 |
 |-------------:|:------------|
 | Caso de uso | Agregar categoría |
-| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe loggearse |
+| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe iniciar sesión|
 | **Condición final de éxito** | La categoría fue agregado con éxito al menú del restaurant |
 | **Condición Final de Fallo** | no se pudo agregar categoría
 | **Actor(es) Primario(s)** | Administrador del restaurant|
 | Disparador | El usuario ingresa a la función de agregar categoría. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario administrador del restaurante debe loggearse.
+* 1. El usuario administrador del restaurante debe iniciar sesión.
 * 3. El usuario administrador debe seleccionar la opción de agregar categoría.
 * 4. El usuario administrador debe agregar nombre de la categoría.
 * 5. El usuario administrador debe seleccionar el botón aceptar para subir la categoría al menú.
@@ -120,14 +120,14 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 | Identificador | FONDA_CU_BO_3_6 |
 |-------------:|:------------|
 | Caso de uso | Modificar categoría | 
-| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe loggearse. <br> El restaurante debe tener agregada la categoría al menú. |
+| **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe iniciar sesión. <br> El restaurante debe tener agregada la categoría al menú. |
 | **Condición final de éxito** | La categoría fue modificada exitosamente |
 | **Condición Final de Fallo** | no se pudo modificar la categoría
 | **Actor(es) Primario(s)** | Administrador del restaurant|
 | Disparador | El usuario ingresa modificar categoría. |
 
 ##### Escenario Principal de Éxito 
-* 1. El usuario administrador del restaurante debe loggearse.
+* 1. El usuario administrador del restaurante debe iniciar sesión.
 * 2. El usuario administrador debe seleccionar la opción de modificar categoría.
 * 3. El usuario administrador debe seleccionar la categoría.
 * 4. El usuario administrador puede modificar nombre de la categoría, estatus de la categoría (activo o inactivo), agregar o quitar platillos de la categoría.
