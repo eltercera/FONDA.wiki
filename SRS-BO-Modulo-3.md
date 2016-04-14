@@ -20,6 +20,7 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 
 #### 3.1.3.3 Casos de uso
 
+| Identificador | FONDA_CU_BO_3_1 |
 |-------------:|:------------|
 | Caso de uso | Agregar Platillo | 
 | **Precondición** | El restaurant debe estar registrado en el sistema.<br> El usuario administrador del restaurant debe loggearse |
