@@ -12,10 +12,10 @@ El propósito del Módulo 3 es gestionar el menú de cada uno de los restaurante
 
 | Identificador | Requerimiento | Prioridad |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_3_1 | El sistema deberá agregar platillos a un menú junto a su descripción, precio y respectiva foto| Alta |
-| FONDA_RF_BO_3_2 | El sistema deberá agregar, activar o inactivar un menú de un restaurant| Media |
-| FONDA_RF_BO_3_3 | El sistema deberá modificar platillos de un menú| Alta |
-| FONDA_RF_BO_3_4 | El sistema deberá activar o inactivar  platillos que serán visualizados en el menú del respectivo restaurant| Alta|
+| FONDA_RF_BO_3_1 | El sistema deberá agregar platillos al menú junto a su descripción, precio y respectiva foto| Alta |
+| FONDA_RF_BO_3_2 | El sistema deberá agregar, activar o inactivar una categoría del menú del restaurant| Media |
+| FONDA_RF_BO_3_3 | El sistema deberá modificar platillos del menú| Alta |
+| FONDA_RF_BO_3_4 | El sistema deberá activar o inactivar  platillos que serán visualizados en el menú| Alta|
 | FONDA_RF_BO_3_5 | El sistema deberá activar o inactivar  la opción de sugerencia del día de un platillo en específico del menú del restaurant | Alta |
 
 #### 3.1.3.3 Casos de uso
