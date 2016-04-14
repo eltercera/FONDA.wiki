@@ -5,7 +5,7 @@
 ### 3.1.7 FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
 
 #### 3.1.7.1 Propósito
-El desarrollo de este módulo tiene como finalidad encontrar los restaurantes según las preferencias de cada cliente las cuales están basadas en los diferentes filtros que el cliente seleccione. Asimismo el módulo es capaz de sugerir al cliente una serie de restaurantes. soy gabriela una idiota
+El desarrollo de este módulo tiene como finalidad encontrar los restaurantes según las preferencias de cada cliente las cuales están basadas en los diferentes filtros que el cliente seleccione. Asimismo el módulo es capaz de sugerir al cliente una serie de restaurantes.
 
 #### 3.1.7.2 Requerimientos funcionales
 

@@ -10,10 +10,15 @@
 
 #### Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición.
 
+![Caso de Uso - Gestión de Mesas](images/DCU_BO_2_1.png)
+![Caso de Uso - Consulta de restaurantes](images/DCU_BO_2_2.png)
+![Caso de Uso - Reservas](images/DCU_BO_2_3.png)
+![Caso de Uso - Geoposición](images/DCU_BO_2_4.png)
+![Caso de Uso - Gestión de Restaurantes](images/DCU_BO_2_5.png)
 
 
 #### Módulo 3: Módulo para la gestión de menú, recomendaciones y precios.
-
+![Caso de Uso - Gestión de Menú](images/DCU_BO_3.png)
 
 
 #### Módulo 4: Módulo para la gestión de caja.
@@ -28,7 +33,7 @@
 
 #### Módulo 2: Módulo para el registro de restaurantes favoritos.
 
-
+![Caso de Uso - Restaurantes Favoritos](images/DCU_FO_2_1.png)
 
 #### Módulo 3: Módulo para la búsqueda de restaurantes.
 

@@ -8,7 +8,7 @@
 
 El presente documento tiene como propósito especificar las funcionalidades del sistema FONDA, el cual pretende automatizar toda la gestión de restaurantes, enfocado tanto en el punto de vista del restaurante como el de sus clientes.
 
-Este documento va dirigido  a los usuarios desarrolladores  para utilizarse como herramienta de soporte, orientación y validación de los requerimientos.
+Este documento va dirigido  a los sus usuarios y desarrolladores para utilizarse como herramienta de soporte, orientación y validación de los requerimientos.
 
 ## 1.2 Alcance
 
@@ -33,7 +33,7 @@ FONDA no contempla otros procesos o funcionalidades tanto del restaurante como d
 
 ## 1.3 Definiciones, Acrónimos y Abreviaciones
 
-* **Aplicación móvil **es aquella desarrollada especialmente para ser ejecutada en dispositivos móviles como un teléfono.
+* **Aplicación móvil** es aquella desarrollada especialmente para ser ejecutada en dispositivos móviles como un teléfono.
 * **BackOffice:** Parte del sistema encargada de automatizar todo lo referente desde el punto de vista del restaurante.
 * **Comensal:** Son todos los clientes que asisten a comer al un restaurante.
 * **FrontOffice:** Parte del sistema encargada de automatizar todo lo referente desde el punto de vista del cliente.
@@ -51,6 +51,7 @@ FONDA no contempla otros procesos o funcionalidades tanto del restaurante como d
 ## 1.4 Referencias
 
 * Institute of electrical and electronics engineers,, I.E.E.E. (1998). IEEE Recommended Practice for Software Requirements SpeciÞcations. : United States of America.
+* Carlo magurno, C.M. (2016). FONDA PROYECTO DE DESARROLLO DE SOFTWARE 1516B SECCIÓN 1. Caracas
 
 ## 1.5 Resumen
 
