@@ -22,7 +22,7 @@
 
 
 #### Módulo 4: Módulo para la gestión de caja.
-
+![Caso de Uso - Gestion de la caja del restaurante](images/DCU_BO_4_1.png)
 
 
 ### FrontOffice
