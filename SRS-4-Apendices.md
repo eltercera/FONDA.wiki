@@ -9,8 +9,8 @@
 ### BackOffice
 
 #### Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad.
-![Caso de Uso - Ingreso y gestion](images/DCU_BO_2_1.png)
-![Caso de Uso - Gestion de usuario](images/DCU_BO_2_2.png)
+![Caso de Uso - Ingreso y gestion](images/DCU_BO_1_1.png)
+![Caso de Uso - Gestion de usuario](images/DCU_BO_1_2.png)
 
 
 #### Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición.
