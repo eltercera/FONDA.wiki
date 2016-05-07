@@ -4,19 +4,15 @@
 
 # 1 Introducción
 
+Este documento otorga una visión de la arquitectura del sistema de gestión de restaurantes y comensales FONDA
+
 ## 1.1 Propósito
 
-[Esta sección define el propósito del Documento de Arquitectura de Software, la documentación del proyecto en general y describe brevemente la estructura del documento.]
-
-| Fonda | Versión: 1.0|
-|:-------------:|:--------------|
-| Documento de Arquitectura del Software | Fecha: dd/mm/yyyy|
-| #ID |
+Proveer los objetivos y restricciones de la arquitectura, la representación o modelado de los casos de usos, el esquema lógico y de proceso del sistema, las configuraciones necesarias del entorno para el funcionamiento de la aplicación, el proceso de implementación, el rendimiento y la calidad del sistema.
 
 ## 1.2 Alcance
 
-
-[Una breve descripción del motivo del Documento de Arquitectura de Software y que afecta]
+Explicar y documentar la arquitectura bajo la cual se llevara a cabo el desarrollo del sistema FONDA. [Que afecta] 
 
 ## 1.3 Definiciones, Acrónimos y Abreviaciones
 
