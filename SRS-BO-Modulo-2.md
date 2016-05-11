@@ -2,7 +2,7 @@
 |----------------------------------------------|-------------------|----------------------------------------------|
 -------------------------------------------------------------------------------------------------------------------
 
-### 3.1.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición
+### 3.1.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, número de comensales, mesas y geoposición
 
 #### 3.1.2.1 Propósito
 
