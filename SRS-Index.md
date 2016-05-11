@@ -15,7 +15,7 @@
 * [3 Especificación de requerimientos](SRS-3-Especificacion-de-requerimientos#3-especificación-de-requerimientos)
  * [3.1 Módulos del sistema](SRS-3-Especificacion-de-requerimientos#31-módulos-del-sistema)
   * [3.1.1 BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad](SRS-BO-Modulo-1)
-  * [3.1.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición](SRS-BO-Modulo-2)
+  * [3.1.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, número de comensales, mesas y geoposición](SRS-BO-Modulo-2)
   * [3.1.3 BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios](SRS-BO-Modulo-3)
   * [3.1.4 BackOffice - Módulo 4: Módulo para la gestión de caja](SRS-BO-Modulo-4)
   * [3.1.5 FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios](SRS-FO-Modulo-1)
