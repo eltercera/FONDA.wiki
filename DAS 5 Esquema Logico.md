@@ -1,5 +1,5 @@
-﻿|[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|[6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)|
-|-------------------|--------------------------------------------------|
+﻿|[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|[Índice](DAS\ Index)|[6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)|
+|-------------------|-------------------------|-------------------------|
 ------------------------------------------------------------------------
 
 # 5 Esquema Lógico
@@ -21,5 +21,5 @@ Para cada clase significativa en el paquete, incluya su nombre, breve descripci�
 [ En esta sección se ilustra cómo el software funciona realmente dando algunos casos de uso seleccionado ( o escenario ) realizaciones , y explica cómo los diferentes elementos del modelo de diseño contribuyen a su funcionalidad . ]
 
 ------------------------------------------------------------------------
-|[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|[6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)|
-|-------------------|--------------------------------------------------|
+|[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|[Índice](DAS\ Index)|[6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)|
+|-------------------|------------------------|--------------------------|

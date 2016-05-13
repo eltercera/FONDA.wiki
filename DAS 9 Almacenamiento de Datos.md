@@ -1,5 +1,5 @@
-﻿|[8 Implementación del Sistema](DAS\ 8\ Implementacion\ del\ Sistema)|[10 Tamaño y Rendimiento](DAS\ 10\ Tamano\ y\ Rendimiento)|
-|-------------------|--------------------------------------------------|
+﻿|[8 Implementación del Sistema](DAS\ 8\ Implementacion\ del\ Sistema)|[Índice](DAS\ Index)|[10 Tamaño y Rendimiento](DAS\ 10\ Tamano\ y\ Rendimiento)|
+|-------------------|-------------------------|-------------------------|
 ------------------------------------------------------------------------
 
 # 9 Almacenamiento de Datos
@@ -9,5 +9,5 @@
 
 
 ------------------------------------------------------------------------
-|[8 Implementación del Sistema](DAS\ 8\ Implementacion\ del\ Sistema)|[10 Tamaño y Rendimiento](DAS\ 10\ Tamano\ y\ Rendimiento)|
-|-------------------|--------------------------------------------------|
+|[8 Implementación del Sistema](DAS\ 8\ Implementacion\ del\ Sistema)|[Índice](DAS\ Index)|[10 Tamaño y Rendimiento](DAS\ 10\ Tamano\ y\ Rendimiento)|
+|-------------------|----------------------|----------------------------|

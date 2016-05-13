@@ -1,5 +1,5 @@
-﻿|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|[9 Almacenamiento de Datos](DAS\ 9\ Almacenamiento\ de\ Datos)|
-|-------------------|--------------------------------------------------|
+﻿|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|[Índice](DAS\ Index)|[9 Almacenamiento de Datos](DAS\ 9\ Almacenamiento\ de\ Datos)|
+|-------------------|------------------------|--------------------------|
 ------------------------------------------------------------------------
 
 # 8 Implementación del Sistema
@@ -17,5 +17,5 @@
 [ Para cada capa , incluir una subsección con su nombre, una enumeración de los subsistemas situados en la capa , y un diagrama de componentes . ]
 
 ------------------------------------------------------------------------
-|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|[9 Almacenamiento de Datos](DAS\ 9\ Almacenamiento\ de\ Datos)|
-|-------------------|--------------------------------------------------|
+|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|[Índice](DAS\ Index)|[9 Almacenamiento de Datos](DAS\ 9\ Almacenamiento\ de\ Datos)|
+|-------------------|-------------------------|-------------------------|
