@@ -81,7 +81,10 @@ Engloba las funcionalidades para el registro e ingreso de comensales a la aplica
 
 #### 4.6 FrontOffice - Módulo 2: Módulo para el registro de restaurantes favoritos
   
-  [Resumen o breve explicacion del modulo]
+Engloba las funcionalidad para el registro de restaurantes favoritos. En la figura "Caso de Uso - Registro de Restaurantes Favoritos" se muestran
+los procesos.
+
+![Caso de Uso - Registro de Restaurantes Favoritos](imagenes/DCU_FO_2_1.png)
 
 [Insertar Diagrama]
 
