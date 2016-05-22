@@ -6,6 +6,43 @@
 
 [ En esta sección se describe la descomposición del sistema en procesos ligeros ( hilos individuales de control) y los procesos de peso pesado (agrupaciones de procesos ligeros ) . Organizar la sección de grupos de procesos que se comunican o interactúan . Describir las principales vías de comunicación entre procesos, como el paso de mensajes , alarmas, y cita. ]
 
+#### 6.1 Procesos de BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad
+
+[Insertar diagramas de secuencia con su explicacion breve]
+
+#### 6.2 Procesos de BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición
+
+[Insertar diagramas de secuencia con su explicacion breve]
+
+#### 6.3 Procesos de BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios
+  
+[Insertar diagramas de secuencia con su explicacion breve]
+
+#### 6.4 Procesos de BackOffice - Módulo 4: Módulo para la gestión de caja
+  
+[Insertar diagramas de secuencia con su explicacion breve]
+
+#### 6.5 Procesos de FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios
+  
+[Insertar diagramas de secuencia con su explicacion breve]
+
+#### 6.6 Procesos de FrontOffice - Módulo 2: Módulo para el registro de restaurantes favoritos
+  
+ [Insertar diagramas de secuencia con su explicacion breve]
+
+ #### 6.7 Procesos de FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
+  
+ [Insertar diagramas de secuencia con su explicacion breve]
+
+#### 6.8 Procesos de FrontOffice - Módulo 4: Módulo de reserva de mesa y arribo al restaurante
+  
+ [Insertar diagramas de secuencia con su explicacion breve]
+
+#### 6.9 Procesos de FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes
+
+[Insertar diagramas de secuencia con su explicacion breve]
+
+
 ------------------------------------------------------------------------
 |[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|[Índice](DAS\ Index)|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|
 |-------------------|---------------------|-----------------------------|
