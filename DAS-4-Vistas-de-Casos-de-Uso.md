@@ -43,10 +43,11 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 
 #### 4.3 BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios
   
-  [Resumen o breve explicacion del modulo]
+  
   ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_1.png)
+  ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_2.png)
 
-[Insertar Diagrama]
+
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
