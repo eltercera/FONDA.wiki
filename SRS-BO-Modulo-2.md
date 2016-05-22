@@ -15,12 +15,15 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 |:-------------:|:--------------|:---------:|
 | FONDA_RF_BO_2_1 | El sistema deberá permitir agregar nuevos restaurantes.| Alta |
 | FONDA_RF_BO_2_2 | El sistema deberá permitir actualizar los datos de los restaurantes registrados.| Media |
-| FONDA_RF_BO_2_3 | El sistema deberá permitir activar o desactivar restaurantes registrados.| Baja |
-| FONDA_RF_BO_2_4 |El sistema deberá permitir agregar nuevas mesas en un restaurante.| Alta |
-| FONDA_RF_BO_2_5 | El sistema deberá permitir actualizar los datos de las mesas en los restaurantes registrados. | Media |
-| FONDA_RF_BO_2_6 | El sistema deberá permitir activar o desactivar las mesas de un restaurante. | Alta |
-| FONDA_RF_BO_2_7 | El sistema deberá permitir consultar las mesas de un restaurante. | Media |
-| FONDA_RF_BO_2_8 | El sistema deberá detectar cuando un comensal llegue a un restaurante. | Alta |
+| FONDA_RF_BO_2_3 | El sistema deberá permitir activar restaurantes registrados.| Baja |
+| FONDA_RF_BO_2_4 | El sistema deberá permitir desactivar restaurantes registrados.| Baja |
+| FONDA_RF_BO_2_5 | El sistema deberá permitir agregar nuevas mesas en un restaurante.| Alta |
+| FONDA_RF_BO_2_6 | El sistema deberá permitir actualizar los datos de las mesas en los restaurantes registrados. | Media |
+| FONDA_RF_BO_2_7 | El sistema deberá permitir activar las mesas de un restaurante. | Alta |
+| FONDA_RF_BO_2_8 | El sistema deberá permitir desactivar las mesas de un restaurante. | Alta |
+| FONDA_RF_BO_2_9 | El sistema deberá consultar Restaurantes | Alta |
+| FONDA_RF_BO_2_10| El sistema deberá detectar cuando un comensal llegue a un restaurante. | Media |
+| FONDA_RF_BO_2_11 | El sistema deberá permitir consultar las mesas de un restaurante. | Media |
 
 #### 3.1.2.3 Casos de uso
 
@@ -209,6 +212,21 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 * 2. El sistema compara la posición del cliente con el restaurante.
 * 3. El sistema avisa que el comensal llegó
 * 4. El CU termina.
+
+***
+| Identificador | FONDA_CU_BO_2_11 |
+|-------------:|:------------|
+| Caso de uso | Consultar mesas. |
+| **Precondición** | Iniciar sesión con rol administrador de restaurante.<br> Ingresar en la sección de gestión de mesas. |
+| **Condición final de éxito** | Se mostrará satisfactoriamente . |
+| **Condición Final de Fallo** | El sistema no puene listar las mesas.
+| **Actor(es) Primario(s)** | Usuario administrador de Restaurante |
+| Disparador | El usuario ingresa en la gestión de mesas. |
+
+##### Escenario Principal de Éxito 
+* 1. Iniciar sesión con rol administrador de restaurante.
+* 2. Dirigirse a la sección de gestión de mesas.
+* 3. El CU termina.
 
 -------------------------------------------------------------------------------------------------------------------
 |[3.1.1 BackOffice - Módulo 1](SRS-BO-Modulo-1)|[Índice](SRS-Index)|[3.1.3 BackOffice - Módulo 3](SRS-BO-Modulo-3)|
