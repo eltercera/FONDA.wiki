@@ -84,7 +84,7 @@ Engloba las funcionalidades para el registro e ingreso de comensales a la aplica
 Engloba las funcionalidad para el registro de restaurantes favoritos. En la figura "Caso de Uso - Registro de Restaurantes Favoritos" se muestran
 los procesos.
 
-![Caso de Uso - Registro de Restaurantes Favoritos](imagenes/DCU_FO_2_1.png)
+![Caso de Uso - Registro de Restaurantes Favoritos](images/DCU_FO_2_1.png)
 
 [Insertar Diagrama]
 
