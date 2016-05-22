@@ -24,17 +24,27 @@ El sistema FONDA consta de una serie de funcionalidades agrupadas por módulos s
 | FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
 
 
-#### 4.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición
+#### 4.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, número comensales, mesas y geoposición
 
-[Resumen o breve explicacion del modulo]
+El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consultar, agregar, modificar, activar o desactivar restaurantes, también se encargará de la gestión de mesas, se podrá consultar, agregar, modificar y activar o desactivar mesas. Se manejará el número de comensales en el restaurante y su geoposición. Éste módulo será usado por un usuario administrador dentro del restaurante.
 
-[Insertar Diagrama]
+![Caso de Uso - Gestion de Mesas](images/DCU_BO_2_1.png)
+![Caso de Uso - Gestion de Restaurantes](images/DCU_BO_2_3.png)
+![Caso de Uso - Geoposición](images/DCU_BO_2_2.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_RF_BO_2_1 | El sistema deberá permitir agregar nuevos restaurantes. | Si tiene impacto en la arquitectura debido a que crea un nuevo Restaurante el cual estará asociado los procesos del sistema de FrontOffice y BackOffice |
+| FONDA_RF_BO_2_2 | El sistema deberá permitir actualizar los datos de los restaurantes registrados.| Si tiene impacto en la arquitectura debido a que edita Restaurantes que estarán asociados los procesos del sistema de FrontOffice y BackOffice|
+| FONDA_RF_BO_2_3 | El sistema deberá permitir activar restaurantes registrados. | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_4 | El sistema deberá permitir desactivar restaurantes registrados. | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_5 | El sistema deberá permitir agregar nuevas mesas en un restaurante. | Si tiene impacto en la arquitectura debido a que crea una nueva Mesa el cual estará asociado los procesos del sistema de FrontOffice y BackOffice|
+| FONDA_RF_BO_2_6 | El sistema deberá permitir actualizar los datos de las mesas en los restaurantes registrados. | Si tiene impacto en la arquitectura debido a que edita Mesas que estarán asociados los procesos del sistema de FrontOffice y BackOffice |
+| FONDA_RF_BO_2_7 | El sistema deberá permitir activar las mesas de un restaurante. | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_8 | El sistema deberá permitir desactivar las mesas de un restaurante. | No tiene impacto en la arquitectura|
+| FONDA_RF_BO_2_9 | El sistema deberá consultar Restaurantes | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_10 | El sistema deberá detectar cuando un comensal llegue a un restaurante. | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_11 | El sistema deberá permitir consultar las mesas de un restaurante. | No tiene impacto en la arquitectura|
 
 #### 4.3 BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios
   
