@@ -16,9 +16,13 @@
 
 #### 6.3 Procesos de BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios
   
-[Insertar diagramas de secuencia con su explicacion breve]
+Diagrama de secuencia listar categoría
  ![diagrama de secuencia ](images/DiagramaSecuenciaListarCategoria.png)
+
+Diagrama de secuencia menú del día
 ![diagrama de secuencia ](images/DiagramaSecuenciaMenuDelDia.png)
+
+Diagrama de secuencia menú principal
 ![diagrama de secuencia ](images/DiagramaSecuenciaMenuPrincipal.png)
 
 #### 6.4 Procesos de BackOffice - Módulo 4: Módulo para la gestión de caja
