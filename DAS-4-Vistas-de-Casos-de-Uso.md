@@ -45,15 +45,19 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
   
   
   ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_1.png)
-  ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_2.png)
-
-
-
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_BO_3_1 | El sistema deberá agregar una categoría al menú |  No tiene impacto en la arquitectura |
+| FONDA_CU_BO_3_2 | El sistema deberá modificar la categoría al menú | No tiene impacto en la arquitectura|
+| FONDA_CU_BO_3_3 | El sistema deberá listar las categorías del menú  | No tiene impacto en la arquitectura |
+
+  ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_2.png)
+| Identificador | Caso de uso | Impacto en la arquitectura |
+|:-------------:|:--------------|:---------:|
+| FONDA_CU_BO_3_1 | El sistema deberá agregar un plato  |  No tiene impacto en la arquitectura |
+| FONDA_CU_BO_3_2 | El sistema deberá modificar un plato | No tiene impacto en la arquitectura|
+| FONDA_CU_BO_3_3 | El sistema deberá listar platos | No tiene impacto en la arquitectura |
+| FONDA_CU_BO_3_4 | El sistema deberá hacer sugerencia del día a un plato | No tiene impacto en la arquitectura |
 
 #### 4.4 BackOffice - Módulo 4: Módulo para la gestión de caja
   
