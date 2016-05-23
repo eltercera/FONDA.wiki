@@ -11,7 +11,7 @@ El sistema FONDA consta de una serie de funcionalidades agrupadas por módulos s
 
  Este módulo brindará  las  herramientas necesarias para realizar la gestión  de usuarios y permitirá mediante el rol asociado a dicho usuario  diferentes operaciones a las cuales tendrá acceso una vez ingrese al sistema.
 
-![Caso de Uso - Gestion de Usuarios BO](images/DCU_BO_RF_1_1.PNG)
+![Caso de Uso - Gestion de Usuarios BO](images/DCU_BO_RF_1_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
@@ -68,14 +68,16 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 
 #### 4.4 BackOffice - Módulo 4: Módulo para la gestión de caja
   
-  [Resumen o breve explicacion del modulo]
+  Engloba las funcionalidades para el funcionamiento de la caja del restaurante.
+  En la figura "Caso de Uso - Gestion de la caja" se muestran los procesos desarrollados en este modulo.
 
-[Insertar Diagrama]
+
+ ![Caso de Uso - Gestion de la caja](images/DCU_BO_4_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
+| FONDA_CU_BO_4_3 | Crear Orden: Crear una cuenta a un comensal | Si tiene impacto en la arquitectura debido a que crea la cuenta que sera pagada. |
+| FONDA_CU_BO_4_9 | Cerrar Factura:[que hace]. . . | [Si/No] [Como]|
 | FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
 
 #### 4.5 FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios
@@ -140,13 +142,14 @@ los procesos.
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
-
+| FONDA_CU_FO_4_1 | Realizar Reserva: permite a un comensal seleccionar fecha, hora y número de comensales para saber si hay si hay disponibilidad en el restaurante elegido.  | Si tiene impacto ya que mediante la reservación se disparan otras funcionalidades del sistema|
+| FONDA_CU_FO_4_2 | Consultar Reservas: permite consultar aquellas reservas realizadas por el comensal. | No tiene impacto en la arquitectura|
+| FONDA_CU_FO_4_3 | Cancelar Reservas: permite al comensal cancelar aquellas reservas a las cuales no pretende asistir. |No tiene impacto en la arquitectura|
+| FONDA_CU_FO_4_4 | Arribo al Restaurante: mediante el envió de las coordenadas de localización del comensal, permite saber que llego al restaurante |Si tiene impacto ya que mediante este proceso se dispara el proceso de realizar pedido|
+| FONDA_CU_FO_4_5 | Realizar Pedido: seleciona los platos que consumira el comensal que hizo la reserva | Tiene impacto ya que mediante este pedido se efectua el proceso de facturacion y cobro.
 #### 4.9 FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes
   
-Engloba las funcionalidades para la gestion de pagos de una orden . En la figura "Caso de Uso - Gestion de pago de la orden" se muestran los precesos para cerrar la cuenta y realizar el pago de la misma
+Engloba las funcionalidades para la gestion de pagos de una orden . En la figura "Caso de Uso - Gestion de pago de la orden" se muestran los procesos para cerrar la cuenta y realizar el pago de la misma
 
 ![Caso de Uso - Gestion de pago de la orden](images/DCU_FO_5_1.png)
 
@@ -157,13 +160,6 @@ Engloba las funcionalidades para la gestion de pagos de una orden . En la figura
 | FONDA_RF_FO_5_3 | El sistema deberá manejar el registro del porcentaje de propinas |  No tiene impacto en la arquitectura|
 | FONDA_RF_FO_5_4 | El sistema deberá procesar el pago de la orden |  No tiene impacto en la arquitectura|
 | FONDA_RF_FO_5_5 | El sistema deberá manejar el registro de los pagos realizados |  No tiene impacto en la arquitectura|
-
-
-| Identificador | Caso de uso | Impacto en la arquitectura |
-|:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
 
 ------------------------------------------------------------------------
 |[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Index)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
