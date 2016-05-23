@@ -9,7 +9,7 @@
 #### 6.1 Procesos de BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad
 
 Diagrama para el listado de Usuarios
-![Diagrama de Secuencia](DS_BO_1_1.png)
+![Diagrama de Secuencia](images/DS_BO_1_1.png)
 
 #### 6.2 Procesos de BackOffice - Módulo 2: Módulo para la gestión de restaurantes, número comensales, mesas y geoposición
 
