@@ -146,7 +146,7 @@ los procesos.
 
 #### 4.9 FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes
   
-Engloba las funcionalidades para la gestion de pagos de una orden . En la figura "Caso de Uso - Gestion de pago de la orden" se muestran los precesos para cerrar la cuenta y realizar el pago de la misma
+Engloba las funcionalidades para la gestion de pagos de una orden . En la figura "Caso de Uso - Gestion de pago de la orden" se muestran los procesos para cerrar la cuenta y realizar el pago de la misma
 
 ![Caso de Uso - Gestion de pago de la orden](images/DCU_FO_5_1.png)
 
@@ -157,13 +157,6 @@ Engloba las funcionalidades para la gestion de pagos de una orden . En la figura
 | FONDA_RF_FO_5_3 | El sistema deberá manejar el registro del porcentaje de propinas |  No tiene impacto en la arquitectura|
 | FONDA_RF_FO_5_4 | El sistema deberá procesar el pago de la orden |  No tiene impacto en la arquitectura|
 | FONDA_RF_FO_5_5 | El sistema deberá manejar el registro de los pagos realizados |  No tiene impacto en la arquitectura|
-
-
-| Identificador | Caso de uso | Impacto en la arquitectura |
-|:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
 
 ------------------------------------------------------------------------
 |[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Index)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
