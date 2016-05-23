@@ -45,6 +45,7 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
   
   
   ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_1.png)
+
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
 | FONDA_CU_BO_3_1 | El sistema deberá agregar una categoría al menú |  No tiene impacto en la arquitectura |
@@ -52,6 +53,7 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 | FONDA_CU_BO_3_3 | El sistema deberá listar las categorías del menú  | No tiene impacto en la arquitectura |
 
   ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_2.png)
+
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
 | FONDA_CU_BO_3_1 | El sistema deberá agregar un plato  |  No tiene impacto en la arquitectura |
