@@ -32,7 +32,17 @@ Diagrama de secuencia menú principal
 
 #### 6.4 Procesos de BackOffice - Módulo 4: Módulo para la gestión de caja
   
-[Insertar diagramas de secuencia con su explicacion breve]
+Diagrama de secuencia Listar Ordenes Abiertas
+ ![diagrama de secuencia ](images/DAS_BO_4_2.png)
+
+Diagrama de secuencia Listar Ordenes Cerradas
+![diagrama de secuencia ](images/DAS_BO_4_1.png)
+
+Diagrama de secuencia Agregar Orden
+![diagrama de secuencia ](images/DAS_BO_4_3.png)
+
+Diagrama de secuencia Pagar
+![diagrama de secuencia ](images/DAS_BO_4_4.png)
 
 #### 6.5 Procesos de FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios
   
