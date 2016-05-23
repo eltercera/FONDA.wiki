@@ -113,8 +113,8 @@ los procesos.
 | FONDA_CU_FO_2_7 | Dar click en estrella de favoritos para eliminar | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
 | FONDA_CU_FO_2_8 |  Guardar datos en la base de datos | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
 | FONDA_CU_FO_2_9 | Consultar restaurantes de la lista de restaurante favoritos | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software |
-| FONDA_CU_FO_2_9 | Consultar datos de la base de datos  | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software |
-| FONDA_CU_FO_2_10 |  Consultar informacion general de restaurante : mostrar toda la informacion contenida en el sistema referente al restaurant |  Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
+| FONDA_CU_FO_2_10 | Consultar datos de la base de datos  | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software |
+| FONDA_CU_FO_2_11 |  Consultar informacion general de restaurante : mostrar toda la informacion contenida en el sistema referente al restaurant |  Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
 
  #### 4.7 FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
   
