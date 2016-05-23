@@ -72,13 +72,13 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
   En la figura "Caso de Uso - Gestion de la caja" se muestran los procesos desarrollados en este modulo.
 
 
- ![Caso de Uso - Registro y Autentificación](images/DCU_BO_4_1.png)
+ ![Caso de Uso - Gestion de la caja](images/DCU_BO_4_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_BO_4_3 | Crear Orden: Crear una cuenta a un comensal | Si tiene impacto en la arquitectura debido a que crea la cuenta que sera pagada. |
+| FONDA_CU_BO_4_9 | Crear Factura: Cierra la cuenta de un comensal y genera su factura respectiva | Si, tiene impacto ya que es la confirmacion de que se ha pagado una cuenta|
+| FONDA_CU_BO_4_8 | Consultar Order: Consulta las cuentas de un restaurante | N tiene un impacto, su funcion es unicamente para verificar cuales ordenes estan activas o cuales fueron cerradas. Aunque puede modificar ordenes activas y cerralas a partir de la consulta |
 
 #### 4.5 FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios
   
@@ -142,10 +142,11 @@ los procesos.
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
-
+| FONDA_CU_FO_4_1 | Realizar Reserva: permite a un comensal seleccionar fecha, hora y número de comensales para saber si hay si hay disponibilidad en el restaurante elegido.  | Si tiene impacto ya que mediante la reservación se disparan otras funcionalidades del sistema|
+| FONDA_CU_FO_4_2 | Consultar Reservas: permite consultar aquellas reservas realizadas por el comensal. | No tiene impacto en la arquitectura|
+| FONDA_CU_FO_4_3 | Cancelar Reservas: permite al comensal cancelar aquellas reservas a las cuales no pretende asistir. |No tiene impacto en la arquitectura|
+| FONDA_CU_FO_4_4 | Arribo al Restaurante: mediante el envió de las coordenadas de localización del comensal, permite saber que llego al restaurante |Si tiene impacto ya que mediante este proceso se dispara el proceso de realizar pedido|
+| FONDA_CU_FO_4_5 | Realizar Pedido: seleciona los platos que consumira el comensal que hizo la reserva | Tiene impacto ya que mediante este pedido se efectua el proceso de facturacion y cobro.
 #### 4.9 FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes
   
 Engloba las funcionalidades para la gestion de pagos de una orden . En la figura "Caso de Uso - Gestion de pago de la orden" se muestran los procesos para cerrar la cuenta y realizar el pago de la misma

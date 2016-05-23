@@ -10,9 +10,14 @@
 
 [Insertar diagramas de secuencia con su explicacion breve]
 
-#### 6.2 Procesos de BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición
+#### 6.2 Procesos de BackOffice - Módulo 2: Módulo para la gestión de restaurantes, número comensales, mesas y geoposición
 
+Diagrama de Manejo de Restaurantes
 ![Diagrama de Secuencia](images/DAS_BO_2_1.png)
+Diagrama de Manejo de Mesas
+![Diagrama de Secuencia](images/DAS_BO_2_2.png)
+Diagrama de Manejo de Categorías
+![Diagrama de Secuencia](images/DAS_BO_2_3.png)
 
 #### 6.3 Procesos de BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios
   
@@ -48,9 +53,13 @@ Diagrama de secuencia menú principal
 #### 6.9 Procesos de FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes
 
 Diagrama de secuencia de listar historial de pagos de un restaurante
-![Diagrama de Secuencia](images/DS_FO_5_1.png)
+![Diagrama de Secuencia](images/DS_FO_5_5.png)
 
+Diagrama de secuencia de consultar orden y cierre de cuenta 
+![Diagrama de Secuencia](images/DS_FO_5_1_Cierre.png)
 
+Diagrama de secuencia de consultar factura
+![Diagrama de Secuencia](images/DS_FO_5_1_Consulta.png)
 
 ------------------------------------------------------------------------
 |[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|[Índice](DAS\ Index)|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|
