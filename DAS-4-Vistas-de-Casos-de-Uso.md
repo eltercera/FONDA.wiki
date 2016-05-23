@@ -136,9 +136,8 @@ los procesos.
 
 #### 4.8 FrontOffice - Módulo 4: Módulo de reserva de mesa y arribo al restaurante
   
-  [Resumen o breve explicacion del modulo]
-
-[Insertar Diagrama]
+![Caso de Uso - Reserva y arribo al restaurante](images/DCU_FO_4_1.png)
+![Caso de Uso - Reserva BO](images/DCU_BO_4_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
