@@ -12,7 +12,12 @@
 
 #### 6.2 Procesos de BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición
 
+Diagrama de Manejo de Restaurant
 ![Diagrama de Secuencia](images/DAS_BO_2_1.png)
+Diagrama de Manejo de Mesas
+![Diagrama de Secuencia](images/DAS_BO_2_2.png)
+Diagrama de Manejo de Categorias
+![Diagrama de Secuencia](images/DAS_BO_2_3.png)
 
 #### 6.3 Procesos de BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios
   
