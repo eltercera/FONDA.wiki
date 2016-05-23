@@ -142,7 +142,7 @@ los procesos.
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_CU_FO_4_1 | Realizar Reserva: permite a un comensal seleccionar fecha, hora y número de comensales para saber si hay si hay disponibilidad en el restaurante elegido.  | |
+| FONDA_CU_FO_4_1 | Realizar Reserva: permite a un comensal seleccionar fecha, hora y número de comensales para saber si hay si hay disponibilidad en el restaurante elegido.  | Si tiene impacto ya que mediante la reservación se disparan otras funcionalidades del sistema|
 | FONDA_CU_FO_4_2 | Consultar Reservas: permite consultar aquellas reservas realizadas por el comensal. | No tiene impacto en la arquitectura|
 | FONDA_CU_FO_4_3 | Cancelar Reservas: permite al comensal cancelar aquellas reservas a las cuales no pretende asistir. |No tiene impacto en la arquitectura|
 | FONDA_CU_FO_4_4 | Arribo al Restaurante: mediante el envió de las coordenadas de localización del comensal, permite saber que llego al restaurante |Si tiene impacto ya que mediante este proceso se dispara el proceso de realizar pedido|
