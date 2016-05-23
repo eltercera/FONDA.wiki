@@ -11,7 +11,7 @@ El sistema FONDA consta de una serie de funcionalidades agrupadas por módulos s
 
  Este módulo brindará  las  herramientas necesarias para realizar la gestión  de usuarios y permitirá mediante el rol asociado a dicho usuario  diferentes operaciones a las cuales tendrá acceso una vez ingrese al sistema.
 
-![Caso de Uso - Gestion de Usuarios BO](images/DCU_BO_RF_1_1.PNG)
+![Caso de Uso - Gestion de Usuarios BO](images/DCU_BO_RF_1_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
