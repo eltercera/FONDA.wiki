@@ -6,7 +6,7 @@
 
 Para la implementación del sistema se utilizaran la estructura de clases que se muestra en la figura "Diagrama de Dominio de Clases"
 
-![Diagrama de Dominio de Clases](images/Dominio_de_clases.png)
+![Diagrama de Dominio de Clases](images/Dominio_de_Clases.png)
 
 ## 5.1 Descomposición del Modelo de Diseño
 
