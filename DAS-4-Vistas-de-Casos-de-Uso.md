@@ -9,16 +9,20 @@ El sistema FONDA consta de una serie de funcionalidades agrupadas por módulos s
 
 #### 4.1 BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad
 
-[Resumen o breve explicacion del modulo]
+ Este módulo brindará  las  herramientas necesarias para realizar la gestión  de usuarios y permitirá mediante el rol asociado a dicho usuario  diferentes operaciones a las cuales tendrá acceso una vez ingrese al sistema.
 
-[Insertar Diagrama]
+![Caso de Uso - Gestion de Usuarios BO](images/DCU_BO_RF_1_1.PNG)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
-
+| FONDA_RF_BO_1_1 | Registrar Uuario: Permite registrar un usuario en el sistema]. . | Si tiene impacto en la arquitectura dado que se crea un usuario con un rol que podra interactuar con el sistema.||
+| FONDA_RF_BO_1_2 | Iniciar sesión: Permite ingresar a un usuario al sistema. | No tiene impacto en la arquitectura|
+| FONDA_RF_BO_1_3 | Cerrar sesión: Permite al usuario que esta en el sistema cerrar su sesion. |No tiene impacto en la arquitectura |
+| FONDA_RF_BO_1_4 | Consultar Usuarios: El sistema debera permitir  consultar los usuarios  del sistema . | No tiene impacto en la arquitectura|
+| FONDA_RF_BO_1_5 | Modificar Usuario: El sistema debera permitir  la modificacion de usuario.| No tiene impacto en la arquitectura|
+| FONDA_RF_BO_1_6 | Desactivar Usuario: EL sistema debera permirir la dactivacion de usuarios. |No tiene impacto en la arquitectura|
+| FONDA_RF_BO_1_7 | Restablecer Contraseña: El sistema permite el restablecimeitno de la contraseña. |No tiene impacto en la arquitectura|
+| FONDA_RF_BO_1_8 | Activar usuario: El sistema debera permitir la activacion de un usuario. |No tiene impacto en la arquitectura|
 
 #### 4.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, número comensales, mesas y geoposición
 
