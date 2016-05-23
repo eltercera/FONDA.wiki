@@ -72,12 +72,12 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
   En la figura "Caso de Uso - Gestion de la caja" se muestran los procesos desarrollados en este modulo.
 
 
- ![Caso de Uso - Registro y Autentificación](images/DCU_BO_4_1.png)
+ ![Caso de Uso - Gestion de la caja](images/DCU_BO_4_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
+| FONDA_CU_BO_4_3 | Crear Orden: Crear una cuenta a un comensal | Si tiene impacto en la arquitectura debido a que crea la cuenta que sera pagada. |
+| FONDA_CU_BO_4_9 | Cerrar Factura:[que hace]. . . | [Si/No] [Como]|
 | FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
 
 #### 4.5 FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios
