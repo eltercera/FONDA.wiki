@@ -1,4 +1,4 @@
-﻿|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Indice)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
+|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Indice)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
 |----------|-----------------------|------------------------------------|
 ------------------------------------------------------------------------
 
@@ -100,9 +100,16 @@ los procesos.
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_FO_2_1 | Agregar restaurante a la lista de restaurantes favoritos : permite al usuario agregar un restaurante a su lista de restaurantes favoritos | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software |
+| FONDA_CU_FO_2_2 |  Consultar informacion general de restaurante agregar : mostrar toda la informacion contenida en el sistema referente al restaurant |  Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
+| FONDA_CU_FO_2_4 |  Dar click en estrella de favoritos para agregar. | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software| 
+| FONDA_CU_FO_2_5 |  Guardar datos en la base de datos | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software| 
+| FONDA_CU_FO_2_6 |  Eliminar restaurant de la lista de restaurantes favoritos | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software| 
+| FONDA_CU_FO_2_7 | Dar click en estrella de favoritos para eliminar | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
+| FONDA_CU_FO_2_8 |  Guardar datos en la base de datos | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
+| FONDA_CU_FO_2_9 | Consultar restaurantes de la lista de restaurante favoritos | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software |
+| FONDA_CU_FO_2_9 | Consultar datos de la base de datos  | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software |
+| FONDA_CU_FO_2_10 |  Consultar informacion general de restaurante : mostrar toda la informacion contenida en el sistema referente al restaurant |  Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
 
  #### 4.7 FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
   
