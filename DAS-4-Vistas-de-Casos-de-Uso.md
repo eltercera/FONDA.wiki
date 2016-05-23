@@ -1,15 +1,10 @@
-﻿|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Indice)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
+﻿|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Index)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
 |----------|-----------------------|------------------------------------|
 ------------------------------------------------------------------------
 
 # 4 Vistas de Casos de Uso
 
-[ Esta sección lista los casos de uso o escenarios a partir del modelo de casos de uso, si representan importancia en la funcionalidad o si tienen una arquitectura de gran cobertura o ilustran un procedimiento específico, delicado punto de la arquitectura. ]
-[Breve Descripcion.]
-
 El sistema FONDA consta de una serie de funcionalidades agrupadas por módulos según los componentes que lo conforman. El BackOffice, que se encarga de la gestión de restaurante contiene las funcionalidades para el manejo y control de: empleados, mesas, ubicación, menú, administración, entre otros servicios del restaurante. Mientras que el FrontOffice, maneja la búsqueda de restaurante, reservación de mesa y elaboración de ordenes, que el comensal pueda solicitar de manera remota, por medio de un dispositivo telefónico Android.
-
-[Si se tiene, insertar el diagrama de casos de uso de todo el sistema o por cada uno de los componentes.]
 
 #### 4.1 BackOffice - Módulo 1: Módulo de ingreso, gestión de usuarios y seguridad
 
@@ -24,23 +19,35 @@ El sistema FONDA consta de una serie de funcionalidades agrupadas por módulos s
 | FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
 
 
-#### 4.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, comensales, mesas y geoposición
+#### 4.2 BackOffice - Módulo 2: Módulo para la gestión de restaurantes, número comensales, mesas y geoposición
 
-[Resumen o breve explicacion del modulo]
+El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consultar, agregar, modificar, activar o desactivar restaurantes, también se encargará de la gestión de mesas, se podrá consultar, agregar, modificar y activar o desactivar mesas. Se manejará el número de comensales en el restaurante y su geoposición. Éste módulo será usado por un usuario administrador dentro del restaurante.
 
-[Insertar Diagrama]
+![Caso de Uso - Gestion de Mesas](images/DCU_BO_2_1.png)
+![Caso de Uso - Gestion de Restaurantes](images/DCU_BO_2_3.png)
+![Caso de Uso - Geoposición](images/DCU_BO_2_2.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_RF_BO_2_1 | El sistema deberá permitir agregar nuevos restaurantes. | Si tiene impacto en la arquitectura debido a que crea un nuevo Restaurante el cual estará asociado los procesos del sistema de FrontOffice y BackOffice |
+| FONDA_RF_BO_2_2 | El sistema deberá permitir actualizar los datos de los restaurantes registrados.| Si tiene impacto en la arquitectura debido a que edita Restaurantes que estarán asociados los procesos del sistema de FrontOffice y BackOffice|
+| FONDA_RF_BO_2_3 | El sistema deberá permitir activar restaurantes registrados. | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_4 | El sistema deberá permitir desactivar restaurantes registrados. | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_5 | El sistema deberá permitir agregar nuevas mesas en un restaurante. | Si tiene impacto en la arquitectura debido a que crea una nueva Mesa el cual estará asociado los procesos del sistema de FrontOffice y BackOffice|
+| FONDA_RF_BO_2_6 | El sistema deberá permitir actualizar los datos de las mesas en los restaurantes registrados. | Si tiene impacto en la arquitectura debido a que edita Mesas que estarán asociados los procesos del sistema de FrontOffice y BackOffice |
+| FONDA_RF_BO_2_7 | El sistema deberá permitir activar las mesas de un restaurante. | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_8 | El sistema deberá permitir desactivar las mesas de un restaurante. | No tiene impacto en la arquitectura|
+| FONDA_RF_BO_2_9 | El sistema deberá consultar Restaurantes | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_10 | El sistema deberá detectar cuando un comensal llegue a un restaurante. | No tiene impacto en la arquitectura |
+| FONDA_RF_BO_2_11 | El sistema deberá permitir consultar las mesas de un restaurante. | No tiene impacto en la arquitectura|
 
 #### 4.3 BackOffice - Módulo 3: Módulo para la gestión de menú, recomendaciones y precios
   
-  [Resumen o breve explicacion del modulo]
+  
+  ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_1.png)
+  ![Caso de Uso - Registro y Autentificación](images/DCU_BO_3_2.png)
 
-[Insertar Diagrama]
+
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
@@ -74,10 +81,11 @@ Engloba las funcionalidades para el registro e ingreso de comensales a la aplica
 | FONDA_CU_FO_1_1 | Registro de Cuenta de usuario: Permite al comensal crearse una cuenta para ingresar al sistema.| Si tiene impacto en la arquitectura debido a que crea la cuenta a la cual estaran asociados los procesos de reservacion y solicitud de ordenes del sistema de FrontOffice |
 | FONDA_CU_FO_1_2 | Inicio de sesion de usuario: Verifica la cuenta de usuario y realiza el ingreso de un dispositivo al FrontOffice.| No tiene impacto en la arquitectura, solo permite el ingreso al FrontOffice|
 | FONDA_CU_FO_1_3 | Confirmacion cuenta del usuario: Comprueba los datos ingresados para el inicio de sesión de una cuenta de usuario (correo y contraseña) con los datos asentados en la base de datos. | No tiene impacto en la arquitectura. |
-| FONDA_CU_FO_1_4 | Cierre de sesion de usuario: Deshabilita el token asociado al dispositivo desde el cual se realiza la solicitud de cierre de sesión. | No tiene impacto en la arquitectura|
-| FONDA_CU_FO_1_5 | Modificacion de perfil de usuario: Cambio de la informacion asentada en la base de datos del perfil asociado a la cuenta de usuario |  No tiene impacto en la arquitectura|
-| FONDA_CU_FO_1_6 | Recuperacion de contraseña: -Por definir-|  No tiene impacto en la arquitectura |
-| FONDA_CU_FO_1_7 | Cambio de estatus de la cuenta de usuario: Habilitar o deshabilitar la cuenta de usuario. |No tiene impacto en la arquitectura|
+| FONDA_CU_FO_1_4 | Modificacion de perfil de usuario: Cambio de la informacion asentada en la base de datos del perfil asociado a la cuenta de usuario |  No tiene impacto en la arquitectura|
+| FONDA_CU_FO_1_5 | Agregar perfil a la cuenta de usuario: Crea un nuevo perfil y lo asocia a la cuenta de usuario|  No tiene impacto en la arquitectura |
+| FONDA_CU_FO_1_6 | Eliminar perfil de la cuenta de usuario: Eliminar los perfiles seleccionados de la cuenta del usuario |No tiene impacto en la arquitectura|
+| FONDA_CU_FO_1_7 |Listar los perfiles de la cuenta de usuario: Muestra los perfiles que tiene un usuario asociados a su cuenta |No tiene impacto en la arquitectura|
+| FONDA_CU_FO_1_8 |Recuperación de contraseña: Realiza un cambio en la contraseña de la cuenta de usuario  |No tiene impacto en la arquitectura|
 
 #### 4.6 FrontOffice - Módulo 2: Módulo para el registro de restaurantes favoritos
   
@@ -131,5 +139,5 @@ los procesos.
 | FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
 
 ------------------------------------------------------------------------
-|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Indice)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
+|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Index)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
 |----------|-----------------------|------------------------------------|
