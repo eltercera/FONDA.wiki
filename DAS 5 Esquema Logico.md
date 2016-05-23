@@ -35,6 +35,7 @@ Estructuras significativas del diseño:
 
 
 
+
 ------------------------------------------------------------------------
 |[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|[Índice](DAS\ Index)|[6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)|
 |-------------------|------------------------|--------------------------|
