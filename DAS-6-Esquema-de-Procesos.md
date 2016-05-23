@@ -48,9 +48,13 @@ Diagrama de secuencia menú principal
 #### 6.9 Procesos de FrontOffice - Módulo 5: Módulo para la gestión y pago de órdenes
 
 Diagrama de secuencia de listar historial de pagos de un restaurante
-![Diagrama de Secuencia](images/DS_FO_5_1.png)
+![Diagrama de Secuencia](images/DS_FO_5_5.png)
 
+Diagrama de secuencia de consultar orden y cierre de cuenta 
+![Diagrama de Secuencia](images/DS_FO_5_1_Cierre.png)
 
+Diagrama de secuencia de consultar factura
+![Diagrama de Secuencia](images/DS_FO_5_1_Consulta.png)
 
 ------------------------------------------------------------------------
 |[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|[Índice](DAS\ Index)|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|
