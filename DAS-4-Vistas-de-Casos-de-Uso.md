@@ -77,8 +77,8 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
 | FONDA_CU_BO_4_3 | Crear Orden: Crear una cuenta a un comensal | Si tiene impacto en la arquitectura debido a que crea la cuenta que sera pagada. |
-| FONDA_CU_BO_4_9 | Cerrar Factura:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_BO_4_9 | Crear Factura: Cierra la cuenta de un comensal y genera su factura respectiva | Si, tiene impacto ya que es la confirmacion de que se ha pagado una cuenta|
+| FONDA_CU_BO_4_8 | Consultar Order: Consulta las cuentas de un restaurante | N tiene un impacto, su funcion es unicamente para verificar cuales ordenes estan activas o cuales fueron cerradas. Aunque puede modificar ordenes activas y cerralas a partir de la consulta |
 
 #### 4.5 FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios
   
