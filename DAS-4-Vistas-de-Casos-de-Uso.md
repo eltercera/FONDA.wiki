@@ -11,7 +11,7 @@ El sistema FONDA consta de una serie de funcionalidades agrupadas por módulos s
 
  Este módulo brindará  las  herramientas necesarias para realizar la gestión  de usuarios y permitirá mediante el rol asociado a dicho usuario  diferentes operaciones a las cuales tendrá acceso una vez ingrese al sistema.
 
-![Caso de Uso - Gestion de Usuarios BO](images/DCU_BO_RF_1_1.PNG)
+![Caso de Uso - Gestion de Usuarios BO](images/DCU_BO_RF_1_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
@@ -68,9 +68,11 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 
 #### 4.4 BackOffice - Módulo 4: Módulo para la gestión de caja
   
-  [Resumen o breve explicacion del modulo]
+  Engloba las funcionalidades para el funcionamiento de la caja del restaurante.
+  En la figura "Caso de Uso - Gestion de la caja" se muestran los procesos desarrollados en este modulo.
 
-[Insertar Diagrama]
+
+ ![Caso de Uso - Registro y Autentificación](images/DCU_BO_4_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
