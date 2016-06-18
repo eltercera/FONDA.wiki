@@ -1,5 +1,4 @@
-
-﻿|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Index)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
+|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Index)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
 |----------|-----------------------|------------------------------------|
 ------------------------------------------------------------------------
 
