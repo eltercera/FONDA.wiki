@@ -123,15 +123,15 @@ los procesos.
 
  #### 4.7 FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
   
-  [Resumen o breve explicacion del modulo]
+El desarrollo de este módulo tiene como finalidad de prestar al usuario una herramienta para la búsqueda de restaurantes y su información relevante con la ayuda de filtros.
 
-[Insertar Diagrama]
+![Caso de Uso - Restaurantes Favoritos](images/DCU_FO_3_2.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_FO_1_1 | Buscar restaurantes:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_FO_1_2 |  Aplicar filtros a busqueda:[que hace]. . . | [Si/No] [Como]|
+| FONDA_CU_FO_1_3 |  Consultar restaurante:[que hace]. . . | [Si/No] [Como] |
 
 #### 4.8 FrontOffice - Módulo 4: Módulo de reserva de mesa y arribo al restaurante
   

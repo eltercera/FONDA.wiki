@@ -5,46 +5,43 @@
 # 3 Objetivos y Limitaciones de la Arquitectura
 
 ##### 1. Desarrollo
-* Ambas aplicaciones deben ser desarrollado bajo un entorno Web.
 * El diseño de cada componente se realizara utilizando el diagrama de clases y diagrama de secuencia en formato UML y el mapeo ORM para el esquema de bases de datos.
 * El diseño del sistema debe ser unificado (un solo diseño por aplicación).
 * Las aplicaciones serán desarrolladas utilizando el paradigma de programación orientada a objetos.
-* Se utilizara el servicio gitHub para el control de versiones del sistema.
-* Se desarrollaran pruebas unitarias para evaluar el funcionamiento correcto de los procesos.
+* Se utilizara el servicio GitHub para el control de versiones del sistema.
+* Se desarrollaran pruebas unitarias de los procesos desarrollados.
 * La comunicación entre las aplicaciones BackOffice y FrontOffice será por medio de servicios Web.
 
 ##### 2. BackOffice
 
-Será implementado con el lenguaje C#, por medio del IDE de desarrollo Visual Studio, elaborando un portal Web para la gestión de restaurantes que optimice los procesos del negocio vinculados a:
+Será implementado con el lenguaje C# con el uso .NET WebForms como Framework de desarrollo para elaborar un portal Web para la gestión de restaurantes que optimice los procesos del negocio vinculados a:
 
-* Modulo de ingreso y gestión de usuarios y seguridad.
-*  Modulo para la gestión de restaurantes, numero de comensales, mesas y geoposición.
-* Modulo para la gestión del menú y recomendaciones del dıa junto con los precios del restaurante.
-* Modulo para la gestión de la caja del restaurante.
+* Módulo de ingreso y gestión de usuarios y seguridad.
+* Módulo para la gestión de restaurantes, numero de comensales, mesas y geoposición.
+* Módulo para la gestión del menú y recomendaciones del dıa junto con los precios del restaurante.
+* Módulo para la gestión de la caja del restaurante.
 
-##### 3. WebService
+##### 3. BackEnd
 
-Deberá ejecutarse en el BackOffice como un proceso del sistema (BackEnd) bajo la arquitectura de REST para ofrecer los servicios y el acceso a datos del sistema, tanto para el FrontOffice como al BackOffice, siendo el medio de comunicación entre ambas aplicaciones.
+Será implementado con el lenguaje C# con el uso .NET Web API como Framework de desarrollo para implementar un servicio web tipo RESTFULL que permita la interacción entre el FrontOffice y los datos del sistema.
 
 ##### 4. FrontOffice
 
-Se elaborara una aplicación para la plataforma Android a través del IDE nativo, Android Studio, esta automatizara los procesos del negocio y ofrecerá los siguientes servicios:
+Se elaborará una aplicación nativa Android para la dispositivos móviles, esta automatizará los procesos del negocio y ofrecerá los siguientes servicios:
 
 * Registro de usuario y autenticación.
-* Modulo para la gestión de restaurantes favoritos.
-* Modulo para la búsqueda de restaurante por filtros o sugerencias.
-* Modulo para la gestión de reserva de mesa y arrivo al restaurante.
-* Modulo para la gestión y pago de la orden.
+* Módulo para la gestión de restaurantes favoritos.
+* Módulo para la búsqueda de restaurante por filtros o sugerencias.
+* Módulo para la gestión de reserva de mesa y arrivo al restaurante.
+* Módulo para la gestión y pago de la orden.
 
 ##### 5. Seguridad
 
-* Para ambas aplicaciones, el acceso al sistema será únicamente con la comprobación de la cuenta de usuario, también se implementara un sistema de confirmación de la cuenta a través de un token de activación para el ingreso en el FrontOffice.
-
-* Control y autorización de los recursos a que acceden los procesos implementados.(Abstracción de los procesos)
+Para el sistema en general, el acceso será únicamente con la comprobación de la cuenta de usuario, también se implementará un sistema de confirmación de la cuenta a través de un token de activación para el ingreso en el FrontOffice.
 
 ##### 6. Persistencia
 
-Para la persistencia de los datos se utilizara el gestor de base de datos Microsoft SQL server, con la implementación del mapeo objeto-relacional (ORM)
+Está compuesta por un sistema gestor de bases de datos (SGBD) como almacén principal de datos, y archivos que contendrán información de ciertas entidades específicamente usados en FrontOffice como caché.
 
 ------------------------------------------------------------------------
 |[2 Arquitectura](DAS\ 2\ Arquitectura)|[Índice](DAS\ Index)|[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|

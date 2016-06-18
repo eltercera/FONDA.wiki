@@ -2,10 +2,9 @@
 
 * [1 Introducción](DAS\ 1\ Introduccion)
 	* [1.1 Propósito](DAS\ 1\ Introduccion#1.1-propósito)
-	* [1.2 Alcance](DAS\ 1\ Introduccion#1.2-alcance)
-	* [1.3 Definiciones, Acrónimos y Abreviaciones](DAS\ 1\ Introduccion#1.3-definiciones,\ acrónimos\ y\ abreviaciones)
-	* [1.4 Referencias](DAS\ 1\ Introduccion#1.4-referencias)
-	* [1.5 Resumen](DAS\ 1\ Introduccion#1.5-resumen)
+	* [1.2 Definiciones, Acrónimos y Abreviaciones](DAS\ 1\ Introduccion#1.2-definiciones,\ acrónimos\ y\ abreviaciones)
+	* [1.3 Referencias](DAS\ 1\ Introduccion#1.3-referencias)
+	* [1.4 Resumen](DAS\ 1\ Introduccion#1.4-resumen)
 * [2 Arquitectura](DAS\ 2\ Arquitectura)
 * [3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)
 * [4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)
