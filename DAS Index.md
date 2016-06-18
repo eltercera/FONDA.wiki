@@ -20,3 +20,5 @@
 * [9 Almacenamiento de Datos](DAS\ 9\ Almacenamiento\ de\ Datos)
 * [10 Tamaño y Rendimiento](DAS\ 10\ Tamano\ y\ Rendimiento)
 * [11 Calidad](DAS\ 11\ Calidad)
+
+[Especificación de requerimientos del software (ERS)](SRS-Index)
