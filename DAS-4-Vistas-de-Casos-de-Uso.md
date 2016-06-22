@@ -1,5 +1,4 @@
-
-﻿|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Index)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
+|[3 Objetivos y Limitaciones de la Arquitectura](DAS\ 3\ Objetivos\ y\ Limitaciones\ de\ la\ Arquitectura)|[Índice](DAS\ Index)|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|
 |----------|-----------------------|------------------------------------|
 ------------------------------------------------------------------------
 
@@ -77,8 +76,8 @@ El Módulo 2, está destinado a la gestión de restaurantes, permitiendo consult
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
 | FONDA_CU_BO_4_3 | Crear Orden: Crear una cuenta a un comensal | Si tiene impacto en la arquitectura debido a que crea la cuenta que sera pagada. |
-| FONDA_CU_BO_4_9 | Cerrar Factura:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_BO_4_9 | Crear Factura: Cierra la cuenta de un comensal y genera su factura respectiva | Si, tiene impacto ya que es la confirmacion de que se ha pagado una cuenta|
+| FONDA_CU_BO_4_8 | Consultar Order: Consulta las cuentas de un restaurante | N tiene un impacto, su funcion es unicamente para verificar cuales ordenes estan activas o cuales fueron cerradas. Aunque puede modificar ordenes activas y cerralas a partir de la consulta |
 
 #### 4.5 FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios
   
@@ -124,21 +123,20 @@ los procesos.
 
  #### 4.7 FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
   
-  [Resumen o breve explicacion del modulo]
+El desarrollo de este módulo tiene como finalidad de prestar al usuario una herramienta para la búsqueda de restaurantes y su información relevante con la ayuda de filtros.
 
-[Insertar Diagrama]
+![Caso de Uso - Restaurantes Favoritos](images/DCU_FO_3_2.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_RF_BO_1_1 | [Nombre]:[que hace]. . . | [Si/No] [Como] |
-| FONDA_RF_BO_1_2 |  [Nombre]:[que hace]. . . | [Si/No] [Como]|
-| FONDA_RF_BO_1_3 |  [Nombre]:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_FO_1_1 | Buscar restaurantes:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_FO_1_2 |  Aplicar filtros a busqueda:[que hace]. . . | [Si/No] [Como]|
+| FONDA_CU_FO_1_3 |  Consultar restaurante:[que hace]. . . | [Si/No] [Como] |
 
 #### 4.8 FrontOffice - Módulo 4: Módulo de reserva de mesa y arribo al restaurante
   
-  [Resumen o breve explicacion del modulo]
-
-[Insertar Diagrama]
+![Caso de Uso - Reserva y arribo al restaurante](images/DCU_FO_4_1.png)
+![Caso de Uso - Reserva BO](images/DCU_BO_4_1.png)
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
