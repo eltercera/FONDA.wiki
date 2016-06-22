@@ -5,7 +5,7 @@
 # 3 Objetivos y Limitaciones de la Arquitectura
 
 ##### 1. Desarrollo
-* El diseño de cada componente se realizara utilizando el diagrama de clases y diagrama de secuencia en formato UML y el mapeo ORM para el esquema de bases de datos.
+* El diseño de cada componente se realizara utilizando el diagrama de clases y diagrama de secuencia en formato UML.
 * El diseño del sistema debe ser unificado (un solo diseño por aplicación).
 * Las aplicaciones serán desarrolladas utilizando el paradigma de programación orientada a objetos.
 * Se utilizara el servicio GitHub para el control de versiones del sistema.
