@@ -19,7 +19,7 @@ Estructuras significativas del diseño:
 * **Restaurant:** Contiene la información pertinente del restaurante como el nombre, hora de cierre, ranking, coordenas, empleados, mesas, menúes, entre otros.
 * **Profile:** Simboliza un perfil asociado a la cuenta de usuario con el cual se realizan las ordenes en el restaurante.
 * **DishOrder:** Registro de un platillo asociado a la cuenta de pedidos de un perfil, contiene el plato solicitado y su cantidad.
-* **Dish: Representa el plato del menú con su respectiva información de descripción, costo e imagen.
+* **Dish**: Representa el plato del menú con su respectiva información de descripción, costo e imagen.
 * **MenuCategory:** Conforma el menú de un restaurante englobando los platillos de un restaurante según una categoría 
 * **Table:** Representa el numero de la mesa de un restaurante con su capacidad.
 
