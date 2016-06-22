@@ -40,7 +40,14 @@ Diagrama de secuencia menú principal
 
 #### 6.6 Procesos de FrontOffice - Módulo 2: Módulo para el registro de restaurantes favoritos
   
- [Insertar diagramas de secuencia con su explicacion breve]
+Diagrama de secuencia de agregar restaurante favorito de un commensal
+![Diagrama de Secuencia](images/DAS_FO_2_1.png)
+
+Diagrama de secuencia de eliminar restaurante favorito de un commensal 
+![Diagrama de Secuencia](images/DAS_FO_2_2.png)
+
+Diagrama de secuencia de consultar la los restaurantes favoritos de un commensal logueado
+![Diagrama de Secuencia](images/DAS_FO_2_3.png)
 
  #### 6.7 Procesos de FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
   
