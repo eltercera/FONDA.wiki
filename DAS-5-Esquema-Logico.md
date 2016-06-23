@@ -75,7 +75,7 @@ El diseño de la capa de lógica de negocio para FrontOffice o la aplicación m�
 
 **Diagrama de clases capa de presentación (BackOffice)**
 
-[!Diagrama de clases capa de presentación (BackOffice)](images/BO_Logica_Negocio.png)](images/BO_Logica_Negocio.png)
+![Diagrama de clases capa de presentación (BackOffice)](images/BO_Logica_Negocio.png)
 
 ------------------------------------------------------------------------
 |[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|[Índice](DAS\ Index)|[6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)|
