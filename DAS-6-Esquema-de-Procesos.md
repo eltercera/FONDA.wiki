@@ -34,16 +34,25 @@ Diagrama de secuencia menú principal
 #### 6.4 Procesos de BackOffice - Módulo 4: Módulo para la gestión de caja
   
 Diagrama de secuencia Listar Ordenes Abiertas
- ![diagrama de secuencia ](images/DAS_BO_4_2.png)
+ ![diagrama de secuencia ](images/DS_BO_G2_M4_Ordenes_Abiertas.png)
 
 Diagrama de secuencia Listar Ordenes Cerradas
-![diagrama de secuencia ](images/DAS_BO_4_1.png)
+![diagrama de secuencia ](images/DS_BO_G2_M4_Ordenes_Cerradas.png)
 
-Diagrama de secuencia Agregar Orden
-![diagrama de secuencia ](images/DAS_BO_4_3.png)
+Diagrama de secuencia Ver Detalle de la Orden
+![diagrama de secuencia ](images/DS_BO_G2_M4_Detalle_Orden.png)
 
-Diagrama de secuencia Pagar
-![diagrama de secuencia ](images/DAS_BO_4_4.png)
+Diagrama de secuencia Ver Detalle de la Factura
+![diagrama de secuencia ](images/DS_BO_G2_M4_Detalle_Factura.png)
+
+Diagrama de secuencia Listar Facturas
+![diagrama de secuencia ](images/DS_BO_G2_M4_Listar_Facturas.png)
+
+Diagrama de secuencia Imprimir Factura
+![diagrama de secuencia ](images/DS_BO_G2_M4_Imprimir_Factura.png)
+
+Diagrama de secuencia Cerrar Caja
+![diagrama de secuencia ](images/DS_BO_G2_M4_Cerrar_Caja.png)
 
 #### 6.5 Procesos de FrontOffice - Módulo 1: Módulo para el registro y autenticación de usuarios
   
