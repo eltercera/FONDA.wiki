@@ -69,7 +69,7 @@ El diseño de la capa de acceso a datos para el FrontOffice o la aplicación mó
 
 **Diagrama de clases capa de lógica de negocio (FrontOffice)**
 
-[![Diagrama de clases capa de acceso a datos (FrontOffice)](images/DAS-LogicaFrontOffice.png)](images/DAS-LogicaFrontOffice.png)
+![Diagrama de clases capa de acceso a datos (FrontOffice)](images/DAS-LogicaFrontOffice.png)
 
 El diseño de la capa de lógica de negocio para FrontOffice o la aplicación móvil en Android es el mismo diseño utilizado en la capa de lógica de negocio (BackEnd), solo se modifican los nombres de acuerdo a los estándares de codificación del lenguaje de programación.
 
