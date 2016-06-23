@@ -43,7 +43,7 @@ En el siguiente diagrama se presenta la composición de las clases que par contr
 
 **Diagrama de clases capa de acceso a datos (BackOffice/BackEnd)**
 
-[![Diagrama de clases capa de acceso a datos (BackOffice/BackEnd)](images/Paquetes-FrontOffice.png)](images/DAS-DataAccessBackOfficeBackend.png)
+[![Diagrama de clases capa de acceso a datos (BackOffice/BackEnd)](images//DAS-DataAccessBackOfficeBackend.png)](images/DAS-DataAccessBackOfficeBackend.png)
 
 El diseño de la capa de acceso a datos mostrada de forma general en el diagrama anterior está basada en el patrón de diseño de Data Access Object (DAO), agregando una fuerte definición de interfaces para el acceso a las entidades del dominio. Se destaca el uso de Fluent NHibernate como herramienta de Object-Relational mapping (ORM) dentro del paquete “com.ds201625.fondaDataAccess.HibenateDAO” en el cual se implementan todas las interfaces definidas por los demás paquetes dentro de esta capa realizando una clara separación de responsabilidades y de ser necesario el reemplazo de este paquete sin necesidad ser afectadas las capas superiores.
 
