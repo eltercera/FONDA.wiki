@@ -1,4 +1,4 @@
-﻿|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|[Índice](DAS\ Index)|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|
+﻿|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|[Índice](DAS\ Index)|[7 Implementación del Sistema](DAS\ 8\ Implementacion\ del\ Sistema)|
 |-------------------|----------------------|----------------------------|
 ------------------------------------------------------------------------
 
@@ -80,5 +80,5 @@ Diagrama de secuencia de consultar factura
 ![Diagrama de Secuencia](images/DS_FO_5_1_Consulta.png)
 
 ------------------------------------------------------------------------
-|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|[Índice](DAS\ Index)|[7 Configuración del Entorno](DAS\ 7\ Configuracion\ del\ Entorno)|
+|[5 Esquema Lógico](DAS\ 5\ Esquema\ Logico)|[Índice](DAS\ Index)|[7 Implementación del Sistema](DAS\ 8\ Implementacion\ del\ Sistema)|
 |-------------------|---------------------|-----------------------------|
