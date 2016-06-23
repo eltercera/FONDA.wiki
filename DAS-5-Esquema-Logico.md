@@ -39,6 +39,43 @@ En el siguiente diagrama se presenta la composición de las clases que par contr
 **Diagrama de paquetes (FrontOffice)**
 [![Diagrama de paquetes (FrontOffice)](images/Paquetes-FrontOffice.png)](images/Paquetes-FrontOffice.png)
 
+## 5.3 Diseño de capas y patrones
+
+**Diagrama de clases capa de acceso a datos (BackOffice/BackEnd)**
+
+[![Diagrama de clases capa de acceso a datos (BackOffice/BackEnd)](images/Paquetes-FrontOffice.png)](images/DAS-DataAccessBackOfficeBackend.png)
+
+El diseño de la capa de acceso a datos mostrada de forma general en el diagrama anterior está basada en el patrón de diseño de Data Access Object (DAO), agregando una fuerte definición de interfaces para el acceso a las entidades del dominio. Se destaca el uso de Fluent NHibernate como herramienta de Object-Relational mapping (ORM) dentro del paquete “com.ds201625.fondaDataAccess.HibenateDAO” en el cual se implementan todas las interfaces definidas por los demás paquetes dentro de esta capa realizando una clara separación de responsabilidades y de ser necesario el reemplazo de este paquete sin necesidad ser afectadas las capas superiores.
+
+**Diagrama de clases capa de lógica de negocio (BackOffice)**
+
+[Diagrama de clases capa de lógica de negocio (BackOffice)]
+
+**Diagrama de clases capa de presentación (BackOffice)**
+
+[Diagrama de clases capa de presentación (BackOffice)]
+
+**Diagrama de clases capa de lógica de negocio (BackEnd)**
+
+[![Diagrama de clases capa de lógica de negocio (BackEnd)](images/DAS-Logicabackend.png)](images/DAS-Logicabackend.png)
+
+El diseño de la capa de lógica de negocio para el BackEnd o servicios web de cara a los clientes, se realizó en base al patrón de diseño Comando. En el diagrama anterior se muestra en general el diseño de clases para esta capa, la cual consta de una interfaz única donde se definen los métodos genéricos para el paso de parametros, ejecución y obtención de resultados que deben implementar los comandos. A través de la fábrica de comando *BackEndFactoryCommand* las capas superiores pueden obtener los distintos comandos implementados a través de la única interfaz *ICommand* permitiendo un alto encapsulamiento de la capa de lógica de negocio.
+
+**Diagrama de clases capa de acceso a datos (FrontOffice)**
+
+[![Diagrama de clases capa de acceso a datos (FrontOffice)](images/DAS-DataAccessFrontOffice.png)](images/DAS-DataAccessFrontOffice.png)
+
+El diseño de la capa de acceso a datos para el FrontOffice o la aplicación móvil en Android es similar al diseño aplicado en la capa de acceso a datos (BackOffice/BackEnd) en base a que la mayoría de los datos serán obtenidos a través de un servicio web se usó como sufijo o prefijo de las clases el nombre *service*. Se destaca el uso de la librería Retrofit que provee una rápida implementación de clientes http para el consumo de servicios web de tipo RestFull.
+
+**Diagrama de clases capa de lógica de negocio (FrontOffice)**
+
+[![Diagrama de clases capa de acceso a datos (FrontOffice)](images/DAS-LogicaFrontOffice.png)](images/DAS-LogicaFrontOffice.png)
+
+El diseño de la capa de lógica de negocio para FrontOffice o la aplicación móvil en Android es el mismo diseño utilizado en la capa de lógica de negocio (BackEnd), solo se modifican los nombres de acuerdo a los estándares de codificación del lenguaje de programación.
+
+**Diagrama de clases capa de presentación (BackOffice)**
+
+[Diagrama de clases capa de presentación (BackOffice)]
 
 ------------------------------------------------------------------------
 |[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|[Índice](DAS\ Index)|[6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)|
