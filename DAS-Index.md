@@ -12,7 +12,7 @@
 	* [5.1 Descomposición del Modelo de Diseño](DAS\ 5\ Esquema\ Logico#5.1-descomposición-del-modelo-de-diseño)
 	* [5.2 Diseño de Paquetes](DAS\ 5\ Esquema\ Logico#5.2-diseño-de-paquetes)
 * [6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)
-* [8 Implementación del Sistema](DAS\ 8\ Implementacion\ del\ Sistema)
-* [9 Almacenamiento de Datos](DAS\ 9\ Almacenamiento\ de\ Datos)
+* [7 Implementación del Sistema](DAS\ 8\ Implementacion\ del\ Sistema)
+* [8 Almacenamiento de Datos](DAS\ 9\ Almacenamiento\ de\ Datos)
 
 [Especificación de requerimientos del software (ERS)](SRS-Index)
