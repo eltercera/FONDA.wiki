@@ -20,7 +20,7 @@ Estructuras significativas del diseño:
 * **Profile:** Simboliza un perfil asociado a la cuenta de usuario con el cual se realizan las ordenes en el restaurante.
 * **DishOrder:** Registro de un platillo asociado a la cuenta de pedidos de un perfil, contiene el plato solicitado y su cantidad.
 * **Dish**: Representa el plato del menú con su respectiva información de descripción, costo e imagen.
-* **MenuCategory:** Conforma el menú de un restaurante englobando los platillos de un restaurante según una categoría 
+* **MenuCategory:** Conforma el menú de un restaurante englobando los platillos de un restaurante según una categoría
 * **Table:** Representa el numero de la mesa de un restaurante con su capacidad.
 
 En el siguiente diagrama se presenta las relaciones de herencia que se presentan en las clases del dominio del sistema.
@@ -73,9 +73,6 @@ El diseño de la capa de acceso a datos para el FrontOffice o la aplicación mó
 
 El diseño de la capa de lógica de negocio para FrontOffice o la aplicación móvil en Android es el mismo diseño utilizado en la capa de lógica de negocio (BackEnd), solo se modifican los nombres de acuerdo a los estándares de codificación del lenguaje de programación.
 
-**Diagrama de clases capa de presentación (BackOffice)**
-
-[![Diagrama de clases capa de presentación (BackOffice)](images/DAS-DataAccessFrontOffice.png)](images/BO_Logica_Negocio.png)
 
 ------------------------------------------------------------------------
 |[4 Vistas de Casos de Uso](DAS\ 4\ Vistas\ de\ Casos\ de\ Uso)|[Índice](DAS\ Index)|[6 Esquema de Procesos](DAS\ 6\ Esquema\ de\ Procesos)|
