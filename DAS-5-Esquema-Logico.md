@@ -49,7 +49,7 @@ El diseño de la capa de acceso a datos mostrada de forma general en el diagrama
 
 **Diagrama de clases capa de lógica de negocio (BackOffice)**
 
-[![Diagrama de clases capa de lógica de negocio (BackOffice)](images/DAS-LogicaBackoffice.png](images/DAS-LogicaBackoffice.png)
+[![Diagrama de clases capa de lógica de negocio (BackOffice)](images/DAS-LogicaBackoffice.png)](images/DAS-LogicaBackoffice.png)
 
 **Diagrama de clases capa de presentación (BackOffice)**
 
