@@ -121,7 +121,7 @@ los procesos.
 | FONDA_CU_FO_2_10 | Consultar datos de la base de datos  | Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software |
 | FONDA_CU_FO_2_11 |  Consultar informacion general de restaurante : mostrar toda la informacion contenida en el sistema referente al restaurant |  Este caso no afecta la funcionalidad de otros requerimientos, por lo tanto no tiene impacto en la arquitectura del software|
 
- #### 4.7 FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
+#### 4.7 FrontOffice - Módulo 3: Módulo para la búsqueda de restaurantes
   
 El desarrollo de este módulo tiene como finalidad de prestar al usuario una herramienta para la búsqueda de restaurantes y su información relevante con la ayuda de filtros.
 
@@ -129,9 +129,9 @@ El desarrollo de este módulo tiene como finalidad de prestar al usuario una her
 
 | Identificador | Caso de uso | Impacto en la arquitectura |
 |:-------------:|:--------------|:---------:|
-| FONDA_CU_FO_1_1 | Buscar restaurantes:[que hace]. . . | [Si/No] [Como] |
-| FONDA_CU_FO_1_2 |  Aplicar filtros a busqueda:[que hace]. . . | [Si/No] [Como]|
-| FONDA_CU_FO_1_3 |  Consultar restaurante:[que hace]. . . | [Si/No] [Como] |
+| FONDA_CU_FO_1_1 | Buscar restaurantes: Búsqueda de restaurantes paginada. | No afecta a la arquitectura del sofware como está planteada. Sin embargo se implementan nuevos patrones de diseño. |
+| FONDA_CU_FO_1_2 |  Aplicar filtros a busqueda: Búsqueda de restaurantes por tipo de categoría y/o zona. | No afecta a la arquitectura del sofware como está planteada. Sin embargo se implementan nuevos patrones de diseño. |
+| FONDA_CU_FO_1_3 |  Consultar restaurante: Obtener información de tipo de comida, bicación, zona y horario asociados al restaurante seleccionado. | No afecta a la arquitectura del sofware como está planteada. Sin embargo se implementan nuevos patrones de diseño. |
 
 #### 4.8 FrontOffice - Módulo 4: Módulo de reserva de mesa y arribo al restaurante
   
